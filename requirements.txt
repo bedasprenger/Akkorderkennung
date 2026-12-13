@@ -3,5 +3,6 @@ numpy>=2.1
 scipy>=1.13
 librosa>=0.11
 soundfile>=0.12
+mido>=1.3
 # Optional für --backend ml/hybrid (zieht PyTorch, ca. 200 MB als CPU-Version):
 #   pip install lv-chordia audioop-lts

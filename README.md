@@ -5,7 +5,7 @@ Erkennt Akkorde in Audiodateien (WAV, MP3, FLAC, OGG), auch erweiterte Akkorde
 mit dem richtigen Basston. Ziel ist ein Windows-Übungsprogramm mit Leadsheet und
 Tastaturbildern für Pianisten (später auch Android und iOS).
 
-**Stand:** Schritt 1 von 4, der Erkennungs-Kern mit Kommandozeile.
+**Stand:** Schritt 1 (Erkennungs-Kern) und Schritt 3 (Leadsheet und Klavier-MIDI) von 4.
 
 ## Schnellstart
 
@@ -16,7 +16,16 @@ pip install -e .
 akkorderkennung song.mp3
 akkorderkennung song.mp3 --format json -o song.json
 akkorderkennung song.mp3 --format lab  -o song.lab
+akkorderkennung song.mp3 --export ausgabe --title "Mein Song"   :: Leadsheet (.html) + Klavier-MIDI (.mid)
+akkorderkennung song.json --export ausgabe                      :: aus gespeicherter (korrigierter) Analyse
 ```
+
+### Leadsheet und MIDI
+
+- **Taktraster** (`bars.py`): Die Beats werden bis zum Anfang und Ende der Aufnahme fortgesetzt, doppeltes Tempo wird erkannt (z. B. 162 statt 81 BPM), Taktart (3/4 oder 4/4) und die Eins ergeben sich aus den Akkordwechseln. Akkorde werden auf halbe Takte gerastert, weil die Grenzen des Modells um Bruchteile eines Beats schwanken. Mit `--meter 3|4` und `--tempo-factor 0.5|1|2` lässt sich das korrigieren.
+- **Voicings** (`voicing.py`): dieselbe Voice-Leading-Logik wie in Piano Songwriter Studio. Linke Hand Basston plus Oktave (C2 bis E3), rechte Hand 3 bis 4 Töne um C4 bis G5.
+- **Leadsheet** (`leadsheet.py`): A4 hoch, 4 Takte pro Zeile, Akkordsymbol, Stufe, Tastennamen und Mini-Tastatur (blau links, gold rechts), Zeitangabe zur Aufnahme, gleiche Zeilen als Wiederholung zusammengefasst. Drucken oder „Als PDF speichern“ über den Browser.
+- **MIDI** (`midi_export.py`): Format 1, 480 TPQ, Acoustic Grand Piano, LH Velocity 85, RH 72, Akkordnamen als Marker. Die Tempo-Karte folgt den erkannten Beats, damit die Datei in einer DAW synchron zur Original-Aufnahme läuft. Ein Vorlauf-Takt reicht bis zur ersten Eins.
 
 Optionen:
 

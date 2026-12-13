@@ -44,3 +44,19 @@ def to_dict(a: Analysis) -> dict:
 
 def to_json(a: Analysis) -> str:
     return json.dumps(to_dict(a), ensure_ascii=False, indent=2)
+
+
+def from_dict(d: dict) -> Analysis:
+    """Gespeicherte JSON-Analyse wieder einlesen (z. B. nach Korrekturen von Hand)."""
+    from .decoder import ChordSegment
+    segs = [ChordSegment(c["start"], c["end"], c["root"], c["quality"], c["bass"],
+                         c.get("confidence", 1.0), c.get("alternatives", [])) for c in d["chords"]]
+    return Analysis(path=d["file"], duration=d["duration"], tempo=d["tempo"], beats=d["beats"],
+                    tuning_cents=d.get("tuning_cents", 0.0), tonic=d["key"]["tonic"],
+                    mode=d["key"]["mode"], segments=segs, backend=d.get("backend", "dsp"),
+                    notes=d.get("notes", []))
+
+
+def load_json(path: str) -> Analysis:
+    with open(path, encoding="utf-8") as f:
+        return from_dict(json.load(f))
