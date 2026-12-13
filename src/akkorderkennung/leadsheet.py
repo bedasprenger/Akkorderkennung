@@ -6,7 +6,7 @@ import html
 
 from .bars import BarChord, BarGrid
 from .key import key_name_de
-from .vocabulary import NOTE_NAMES_SHARP, chord_symbol, spell_pc
+from .vocabulary import NOTE_NAMES_FLAT, NOTE_NAMES_SHARP, chord_symbol, spell_pc
 
 _ROMAN = ["I", "bII", "II", "bIII", "III", "IV", "#IV", "V", "bVI", "VI", "bVII", "VII"]
 # In Moll auf die natürliche Molltonleiter bezogen: III, VI, VII ohne b
@@ -32,8 +32,22 @@ def roman(root: int, quality: str, bass: int | None, tonic: int, mode: str = "ma
     return out
 
 
-def _note(m: int, tonic: int, mode: str) -> str:
-    return f"{spell_pc(m % 12, tonic, mode)}{m // 12 - 1}"
+def _note(m: int, tonic: int, mode: str, root: int | None = None) -> str:
+    """Tastenname; im Akkord nach dem Grundton geschrieben (F7: Eb, E7: G#, D#°: F#)."""
+    pc = m % 12
+    if root is None or NOTE_NAMES_SHARP[pc] == NOTE_NAMES_FLAT[pc]:
+        name = spell_pc(pc, tonic, mode)
+    else:
+        rname = spell_pc(root, tonic, mode)
+        iv = (pc - root) % 12
+        if "#" in rname:
+            flat = False
+        elif "b" in rname[1:]:
+            flat = True
+        else:
+            flat = iv in (1, 3, 8, 10)
+        name = (NOTE_NAMES_FLAT if flat else NOTE_NAMES_SHARP)[pc]
+    return f"{name}{m // 12 - 1}"
 
 
 def keyboard_svg(lh, rh, lo: int, hi: int) -> str:
@@ -71,8 +85,8 @@ def _chord_cell(ch: BarChord, tonic: int, mode: str, lo: int, hi: int, show_kb: 
         return '<div class="ch nc"><div class="sym">N.C.</div></div>'
     sym = chord_symbol(ch.root, ch.quality, ch.bass, tonic, mode)
     rn = roman(ch.root, ch.quality, ch.bass, tonic, mode)
-    lh = "-".join(_note(n, tonic, mode) for n in ch.lh[:1])
-    rh = "-".join(_note(n, tonic, mode) for n in ch.rh)
+    lh = "-".join(_note(n, tonic, mode, ch.root) for n in ch.lh[:1])
+    rh = "-".join(_note(n, tonic, mode, ch.root) for n in ch.rh)
     kb = keyboard_svg(ch.lh, ch.rh, lo, hi) if show_kb else ""
     return (f'<div class="ch" style="flex:{ch.beats}"><div class="sym">{html.escape(sym)}</div>'
             f'<div class="rn">{html.escape(rn)}</div>'
@@ -83,6 +97,7 @@ def build_leadsheet_html(grid: BarGrid, title: str, tonic: int, mode: str, *,
                          subtitle: str = "", source: str = "", bars_per_row: int = 4,
                          keyboards: bool = True, auto_print: bool = False) -> str:
     notes = [n for b in grid.bars for c in b.chords for n in c.lh + c.rh]
+    notes += [n for fc in grid.intro for n in fc.chord.lh + fc.chord.rh]
     lo = (min(notes) // 12 * 12) if notes else 36
     hi = (max(notes) // 12 * 12 + 11) if notes else 83
 
@@ -96,6 +111,19 @@ def build_leadsheet_html(grid: BarGrid, title: str, tonic: int, mode: str, *,
             grouped.append((r, 1))
 
     body = []
+    if grid.intro:
+        head = ("Intro (frei, ohne festen Takt)" if grid.free_intro else "Auftakt")
+        cells = []
+        for fc in grid.intro:
+            mins, secs = divmod(fc.start, 60)
+            cells.append(f'<div class="bar free"><div class="num"><span>{fc.end - fc.start:.1f} s</span>'
+                         f'<span class="t">{int(mins)}:{secs:04.1f}</span></div><div class="chords">'
+                         f'{_chord_cell(fc.chord, tonic, mode, lo, hi, keyboards)}</div></div>')
+        body.append(f'<div class="sec">{head}</div>')
+        for i in range(0, len(cells), bars_per_row):
+            body.append(f'<div class="row" style="grid-template-columns:repeat({bars_per_row},minmax(0,1fr))">'
+                        f'{"".join(cells[i:i + bars_per_row])}</div>')
+        body.append(f'<div class="sec">Im Takt ({grid.meter}/4, ♩ = {grid.bpm:.0f})</div>')
     for r, times in grouped:
         cells = []
         for k, bar in enumerate(r):
@@ -143,6 +171,9 @@ def build_leadsheet_html(grid: BarGrid, title: str, tonic: int, mode: str, *,
   .rep-start {{ border-left: 4px double #1d1d1f; }}
   .rep-end {{ border-right: 4px double #1d1d1f !important; }}
   .times {{ position: absolute; right: -2px; top: -12px; font-size: 9pt; font-weight: 700; }}
+  .sec {{ font-size: 9pt; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; margin: 8px 0 3px; }}
+  .free {{ border-left-style: dashed; }}
+  .free:last-child {{ border-right-style: dashed; }}
   .num {{ font-size: 7pt; color: #888; display: flex; justify-content: space-between; }}
   .chords {{ display: flex; gap: 4px; }}
   .ch {{ flex: 1; min-width: 0; }}

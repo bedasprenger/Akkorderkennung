@@ -10,7 +10,7 @@ from __future__ import annotations
 
 import re
 
-from .bars import BarGrid
+from .bars import BarGrid, free_blocks
 from .vocabulary import chord_symbol
 
 TPQ = 480
@@ -40,13 +40,24 @@ def export_midi(grid: BarGrid, path: str, title: str, tonic: int | None = None,
     meta_ev: list[tuple[int, int, object]] = []
     note_ev: list[tuple[int, int, object]] = []
 
+    def put_chord(ch, t0: int, t1: int, label: str) -> None:
+        sym = chord_symbol(ch.root, ch.quality, ch.bass, tonic, mode)
+        meta_ev.append((t0, 1, mido.MetaMessage("marker", text=f"{label} {sym}")))
+        for n, v in [(n, VEL_LH) for n in ch.lh] + [(n, VEL_RH) for n in ch.rh]:
+            note_ev.append((t0, 1, mido.Message("note_on", note=n, velocity=v, channel=0)))
+            note_ev.append((t1, 0, mido.Message("note_off", note=n, velocity=0, channel=0)))
+
+    # Vor der ersten Eins: je Intro-Akkord bzw. Pause ein Takt, dessen Tempo genau
+    # seine Dauer in der Aufnahme ergibt (freies Intro bleibt so synchron).
     tick = 0
-    # Vorlauf bis zur ersten Eins als eigener (leerer) Takt
-    if grid.pickup > 0.05:
-        per_beat = grid.pickup / grid.meter
-        meta_ev.append((0, 0, mido.MetaMessage("set_tempo", tempo=int(per_beat * 1e6))))
-        meta_ev.append((0, 1, mido.MetaMessage("marker", text="Vorlauf")))
-        tick = grid.meter * TPQ
+    for i, (a_t, e_t, ch) in enumerate(free_blocks(grid)):
+        per_beat = max(0.02, (e_t - a_t) / grid.meter)
+        meta_ev.append((tick, 0, mido.MetaMessage("set_tempo", tempo=int(per_beat * 1e6))))
+        if ch is None:
+            meta_ev.append((tick, 1, mido.MetaMessage("marker", text="Vorlauf")))
+        else:
+            put_chord(ch, tick, tick + grid.meter * TPQ - GAP, "Intro" if grid.free_intro else "Auftakt")
+        tick += grid.meter * TPQ
 
     for bar in grid.bars:
         bar_tick = tick
@@ -59,11 +70,7 @@ def export_midi(grid: BarGrid, path: str, title: str, tonic: int | None = None,
             t1 = t0 + ch.beats * TPQ - GAP
             if ch.is_n:
                 continue
-            sym = chord_symbol(ch.root, ch.quality, ch.bass, tonic, mode)
-            meta_ev.append((t0, 1, mido.MetaMessage("marker", text=f"T{bar.number} {sym}")))
-            for n, v in [(n, VEL_LH) for n in ch.lh] + [(n, VEL_RH) for n in ch.rh]:
-                note_ev.append((t0, 1, mido.Message("note_on", note=n, velocity=v, channel=0)))
-                note_ev.append((t1, 0, mido.Message("note_off", note=n, velocity=0, channel=0)))
+            put_chord(ch, t0, t1, f"T{bar.number}")
         tick += grid.meter * TPQ
 
     for track, events in ((meta, meta_ev), (piano, note_ev)):

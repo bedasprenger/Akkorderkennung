@@ -26,6 +26,7 @@ akkorderkennung song.json --export ausgabe                      :: aus gespeiche
 - **Voicings** (`voicing.py`): dieselbe Voice-Leading-Logik wie in Piano Songwriter Studio. Linke Hand Basston plus Oktave (C2 bis E3), rechte Hand 3 bis 4 Töne um C4 bis G5.
 - **Leadsheet** (`leadsheet.py`): A4 hoch, 4 Takte pro Zeile, Akkordsymbol, Stufe, Tastennamen und Mini-Tastatur (blau links, gold rechts), Zeitangabe zur Aufnahme, gleiche Zeilen als Wiederholung zusammengefasst. Drucken oder „Als PDF speichern“ über den Browser.
 - **MIDI** (`midi_export.py`): Format 1, 480 TPQ, Acoustic Grand Piano, LH Velocity 85, RH 72, Akkordnamen als Marker. Die Tempo-Karte folgt den erkannten Beats, damit die Datei in einer DAW synchron zur Original-Aufnahme läuft. Ein Vorlauf-Takt reicht bis zur ersten Eins.
+- **Freies Intro:** Findet der Beat-Tracker erst spät einen festen Puls (rubato gespieltes Intro), stehen die Akkorde davor taktfrei mit Zeitangaben im Abschnitt „Intro“. Der Takt beginnt beim ersten Akkordwechsel auf der Eins, nach dem die Wechsel regelmäßig bleiben. Im MIDI bekommt jeder Intro-Akkord einen eigenen Takt, dessen Tempo genau seiner Dauer in der Aufnahme entspricht.
 
 Optionen:
 

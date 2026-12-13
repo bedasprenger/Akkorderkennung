@@ -46,3 +46,18 @@ def test_roman_minor():
     assert roman(7, "7", 7, 9, "minor") == "VII7"
     assert roman(4, "7", 4, 9, "minor") == "V7"
     assert roman(0, "", 4, 0) == "I/3"
+
+
+def test_free_intro_kept_out_of_bars():
+    # 20 s freies Intro (keine Beats), danach 120 BPM mit einem Akkord pro Takt
+    segs = [ChordSegment(0.0, 8.0, 9, "m", 9, 1.0), ChordSegment(8.0, 20.0, 2, "m", 2, 1.0)]
+    t = 20.0
+    for r, q in [(9, "m"), (2, "m"), (4, "7"), (9, "m")]:
+        segs.append(ChordSegment(t, t + 2.0, r, q, r, 1.0))
+        t += 2.0
+    beats = [16.0 + i * 0.5 for i in range(24)]      # Puls schon 4 s vor dem Takt erkannt
+    g = build_bars(segs, beats, t)
+    assert g.free_intro and g.bars[0].start == 20.0
+    assert [fc.chord.root for fc in g.intro] == [9, 2]
+    voice_bars(g)
+    import mido as _m  # noqa: F401

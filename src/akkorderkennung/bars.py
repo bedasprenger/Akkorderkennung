@@ -36,18 +36,37 @@ class Bar:
 
 
 @dataclass
+class FreeChord:
+    """Akkord vor dem ersten Takt (freies Intro oder Auftakt), nur mit Zeitangaben."""
+    start: float
+    end: float
+    chord: BarChord
+
+
+@dataclass
 class BarGrid:
     meter: int                 # Zählzeiten pro Takt (3 oder 4)
     bpm: float
     pickup: float              # Zeit vor dem ersten Takt (s)
     bars: list[Bar]
+    intro: list[FreeChord] = field(default_factory=list)
+    free_intro: bool = False   # True: Intro ohne festen Puls (rubato)
+
+
+FREE_INTRO_MIN = 4.0   # s ohne erkannten Puls am Anfang = freies Intro
 
 
 def _extend(beats: np.ndarray, duration: float) -> np.ndarray:
-    """Beat-Raster bis zum Anfang und Ende der Aufnahme fortsetzen (z. B. freies Intro)."""
+    """Beat-Raster bis zum Ende fortsetzen, am Anfang nur bei kurzer Lücke.
+
+    Findet der Beat-Tracker erst spät einen Puls (freies, rubato gespieltes Intro),
+    wird das Raster nicht rückwärts verlängert: Die Intro-Akkorde bleiben taktfrei.
+    """
     ibi = float(np.median(np.diff(beats)))
-    head = np.arange(beats[0] - ibi, -0.5 * ibi, -ibi)[::-1]
     tail = np.arange(beats[-1] + ibi, duration - 0.5 * ibi, ibi)
+    if beats[0] > max(FREE_INTRO_MIN, 4 * ibi):
+        return np.r_[beats, tail]
+    head = np.arange(beats[0] - ibi, -0.5 * ibi, -ibi)[::-1]
     return np.r_[head[head >= 0], beats, tail]
 
 
@@ -77,20 +96,6 @@ def _beat_level(beats: np.ndarray, segs: list[ChordSegment], factor: float | Non
     return beats
 
 
-def _slot_labels(beats: np.ndarray, segs: list[ChordSegment]) -> list[int]:
-    """Index des Akkord-Abschnitts, der jede Zählzeit überwiegend abdeckt."""
-    ends = np.r_[beats[1:], beats[-1] + np.median(np.diff(beats))]
-    out = []
-    for a, b in zip(beats, ends):
-        best, best_ov = -1, 0.0
-        for i, s in enumerate(segs):
-            ov = min(b, s.end) - max(a, s.start)
-            if ov > best_ov:
-                best, best_ov = i, ov
-        out.append(best)
-    return out
-
-
 def _majority(segs: list[ChordSegment], a: float, b: float) -> ChordSegment | None:
     best, best_ov = None, 0.0
     for s in segs:
@@ -98,6 +103,23 @@ def _majority(segs: list[ChordSegment], a: float, b: float) -> ChordSegment | No
         if ov > best_ov:
             best, best_ov = s, ov
     return best
+
+
+def free_blocks(grid: "BarGrid") -> list[tuple[float, float, BarChord | None]]:
+    """Zeit vor der ersten Eins lückenlos in Blöcke teilen: Intro-Akkorde und Pausen."""
+    out: list[tuple[float, float, BarChord | None]] = []
+    t = 0.0
+    for fc in grid.intro:
+        if fc.start - t > 0.05:
+            out.append((t, fc.start, None))
+        out.append((max(t, fc.start), fc.end, fc.chord))
+        t = fc.end
+    if grid.pickup - t > 0.05:
+        out.append((t, grid.pickup, None))
+    elif out:
+        s0, _, c = out[-1]
+        out[-1] = (s0, grid.pickup, c)
+    return out
 
 
 def _key(seg: ChordSegment | None):
@@ -109,9 +131,11 @@ def build_bars(segs: list[ChordSegment], beats: list[float], duration: float,
     b = _beat_level(np.asarray(beats, dtype=float), segs, tempo_factor, duration)
     if b.size < 4:
         raise ValueError("Zu wenige Beats erkannt, um Takte zu bilden.")
-    labels = _slot_labels(b, segs)
-    keys = [_key(segs[i]) if i >= 0 else None for i in labels]
-    changes = [k for k in range(1, len(keys)) if keys[k] != keys[k - 1]]
+    # Akkordwechsel (nur im Bereich mit festem Puls) auf den nächsten Beat einrasten
+    changes = []
+    for sg in segs[1:]:
+        if b[0] - 0.25 <= sg.start <= b[-1]:
+            changes.append(int(np.argmin(np.abs(b - sg.start))))
 
     # Taktart und Phase: Akkordwechsel fallen meist auf die Eins
     best = (4, 0, -1.0)
@@ -122,6 +146,19 @@ def build_bars(segs: list[ChordSegment], beats: list[float], duration: float,
             if score > best[2]:
                 best = (m, p, score)
     m, p, _ = best
+
+    # Freies Intro: Der Puls wird oft schon im Übergang erkannt, die Akkorde fallen aber
+    # erst später regelmäßig auf die Eins. Der Takt beginnt beim ersten Wechsel auf der
+    # Eins, nach dem die meisten folgenden Wechsel auf Eins oder Taktmitte liegen.
+    if b[0] > max(FREE_INTRO_MIN, 4 * float(np.median(np.diff(b)))) and changes:
+        half = m // 2 if m == 4 else m
+        for i, c in enumerate(changes):
+            if (c - p) % m:
+                continue
+            nxt = changes[i + 1:i + 9]
+            if not nxt or sum(1 for k in nxt if (k - p) % half == 0) >= 0.8 * len(nxt):
+                p = c
+                break
 
     ibi = float(np.median(np.diff(b)))
     bars: list[Bar] = []
@@ -151,7 +188,17 @@ def build_bars(segs: list[ChordSegment], beats: list[float], duration: float,
         k += m
         if end >= duration:
             break
+    # Akkorde vor der ersten Eins (freies Intro oder Auftakt)
+    first = float(b[p])
+    free = bool(b[0] > max(FREE_INTRO_MIN, 4 * float(np.median(np.diff(b)))))
+    min_len = 0.3 if free else max(0.3, 0.9 * ibi)   # Auftakt: mindestens ein Beat
+    intro = []
+    for sg in segs:
+        a_t, e_t = sg.start, min(sg.end, first)
+        if sg.is_n or e_t - a_t < min_len or a_t >= first:
+            continue
+        intro.append(FreeChord(a_t, e_t, BarChord(0, m, sg.root, sg.quality, sg.bass)))
     # Leere Schluss-Takte entfernen
     while bars and all(c.is_n for c in bars[-1].chords):
         bars.pop()
-    return BarGrid(meter=m, bpm=60.0 / ibi, pickup=float(b[p]), bars=bars)
+    return BarGrid(meter=m, bpm=60.0 / ibi, pickup=first, bars=bars, intro=intro, free_intro=free)

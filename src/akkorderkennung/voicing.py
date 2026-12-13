@@ -118,8 +118,9 @@ def choose_voicing(root: int, quality: str, bass: int, prev_rh=None, prev_bass=N
 def voice_bars(grid) -> None:
     """Setzt lh/rh für jeden Akkord im Taktraster (fortlaufendes Voice Leading)."""
     prev_rh, prev_bass = None, None
-    for bar in grid.bars:
-        for ch in bar.chords:
+    seq = [[fc.chord for fc in grid.intro]] + [bar.chords for bar in grid.bars]
+    for chords in seq:
+        for ch in chords:
             if ch.is_n:
                 continue
             bass = ch.bass if ch.bass is not None else ch.root
