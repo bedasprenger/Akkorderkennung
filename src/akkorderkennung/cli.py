@@ -16,8 +16,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("input", help="Audiodatei (.wav, .mp3, .flac, .ogg)")
     p.add_argument("--format", choices=["table", "json", "lab"], default="table")
     p.add_argument("--output", "-o", help="Ausgabedatei (sonst Bildschirm)")
-    p.add_argument("--backend", choices=["dsp", "ml", "hybrid"], default="dsp",
-                   help="dsp: Signalanalyse (leicht); ml: vortrainiertes Modell (braucht PyTorch); "
+    p.add_argument("--backend", choices=["auto", "dsp", "ml", "hybrid"], default="auto",
+                   help="auto: ml, falls installiert, sonst dsp; dsp: Signalanalyse (leicht); ml: vortrainiertes Modell (braucht PyTorch); "
                         "hybrid: ML-Abschnitte + DSP-Feinbestimmung der Akkordqualität")
     p.add_argument("--min-duration", type=float, default=0.4,
                    help="kürzere Akkorde (Sekunden) werden mit Nachbarn verschmolzen")
@@ -27,6 +27,9 @@ def main(argv: list[str] | None = None) -> int:
     args = p.parse_args(argv)
 
     cfg = DecoderConfig(min_duration=args.min_duration)
+    if args.backend == "auto":
+        from .ml_backend import available
+        args.backend = "ml" if available() else "dsp"
     if args.triads_sevenths_only:
         cfg.qualities = ["", "m", "dim", "aug", "sus4", "7", "maj7", "m7", "m7b5", "dim7"]
     try:

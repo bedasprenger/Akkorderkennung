@@ -22,7 +22,8 @@ Optionen:
 
 | Option | Wirkung |
 |---|---|
-| `--backend dsp` | Signalanalyse (Standard, leicht, läuft später auch mobil) |
+| `--backend auto` | Standard: `ml`, wenn installiert, sonst `dsp` |
+| `--backend dsp` | Signalanalyse (leicht, läuft später auch mobil) |
 | `--backend ml` | Vortrainiertes Modell [lv-chordia](https://github.com/music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition) (ISMIR 2019, MIT), braucht `pip install -e .[ml]` |
 | `--backend hybrid` | ML bestimmt Abschnitte, Grundton und Bass, die DSP-Templates die genaue Qualität |
 | `--min-duration 0.4` | kürzere Akkorde werden mit den Nachbarn verschmolzen |
@@ -58,3 +59,5 @@ Ergebnis auf synthetischen Akkorden (93 Akkorde, alle Typen, 30 % Umkehrungen):
 | hybrid | 68 % | 80 % | 100 % |
 
 Die meisten verbleibenden DSP-Fehler sind tongleiche Akkorde (C#6 = A#m7/C#, Fm/Ab = Ab6). Synthetische Akkorde sind der Heimvorteil der Templates; das ML-Modell wurde auf echten Pop-Aufnahmen trainiert. Welches Backend in echten Songs besser ist, zeigt erst der Test mit echten Aufnahmen.
+
+**Echte Songs (vier Suno-Stücke, Dezember 2026):** Das ML-Backend liefert deutlich ruhigere und musikalisch stimmigere Folgen (z. B. Cmaj7 · Fmaj7 · Bbmaj7 · Ebmaj7 · Abmaj7 · Dbmaj7 bei „Angels Dream“), die DSP-Analyse zerfällt in zu viele kurze Akkorde und erfindet Optionstöne (Ebmaj13, Cmaj13/A). Deshalb ist `ml` jetzt der Standard. Laufzeit für einen 3-Minuten-Song auf 4 CPU-Kernen: ml etwa 27 s, dsp etwa 13 s.
