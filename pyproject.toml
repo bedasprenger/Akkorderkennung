@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "akkorderkennung"
+version = "0.1.0"
+description = "Akkorde (inkl. Erweiterungen und Umkehrungen) aus Audiodateien erkennen"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2.1", "scipy>=1.13", "librosa>=0.11", "soundfile>=0.12"]
+
+[project.optional-dependencies]
+ml = ["lv-chordia>=1.1", "audioop-lts>=0.2; python_version>='3.13'"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+akkorderkennung = "akkorderkennung.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
