@@ -24,7 +24,8 @@ def kebab(text: str) -> str:
 
 
 def export_midi(grid: BarGrid, path: str, title: str, tonic: int | None = None,
-                mode: str = "major") -> None:
+                mode: str = "major", sections: list[dict] | None = None) -> None:
+    from .leadsheet import section_at
     import mido
 
     mid = mido.MidiFile(type=1, ticks_per_beat=TPQ)
@@ -59,8 +60,13 @@ def export_midi(grid: BarGrid, path: str, title: str, tonic: int | None = None,
             put_chord(ch, tick, tick + grid.meter * TPQ - GAP, "Intro" if grid.free_intro else "Auftakt")
         tick += grid.meter * TPQ
 
+    last_sec = ""
     for bar in grid.bars:
         bar_tick = tick
+        sec = section_at(sections or [], (bar.start + bar.end) / 2)
+        if sec and sec != last_sec:
+            meta_ev.append((bar_tick, 1, mido.MetaMessage("cue_marker", text=sec)))
+        last_sec = sec
         bounds = bar.beat_times + [bar.end]
         for j in range(grid.meter):
             dur = max(0.05, bounds[j + 1] - bounds[j])

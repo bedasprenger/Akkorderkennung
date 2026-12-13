@@ -5,7 +5,7 @@ Erkennt Akkorde in Audiodateien (WAV, MP3, FLAC, OGG), auch erweiterte Akkorde
 mit dem richtigen Basston. Ziel ist ein Windows-Übungsprogramm mit Leadsheet und
 Tastaturbildern für Pianisten (später auch Android und iOS).
 
-**Stand:** Schritt 1 (Erkennungs-Kern) und Schritt 3 (Leadsheet und Klavier-MIDI) von 4.
+**Stand:** Schritte 1 bis 3 von 4 (Erkennung, Gemini-Gegenleser, Leadsheet und Klavier-MIDI). Es fehlt das Windows-Programm.
 
 ## Schnellstart
 
@@ -39,6 +39,23 @@ Optionen:
 | `--min-duration 0.4` | kürzere Akkorde werden mit den Nachbarn verschmolzen |
 | `--simplify` | Ausgabe auf Dreiklänge und Septakkorde vereinfachen |
 | `--triads-sevenths-only` | nur Dreiklänge und Septakkorde erkennen |
+
+## Gemini als Gegenleser (optional)
+
+```bat
+pip install -e .[gemini]
+set GEMINI_API_KEY=dein-key
+akkorderkennung song.mp3 --gemini --export ausgabe
+```
+
+Gemini (Standard `gemini-3.8-flash`, änderbar mit `--gemini-model`) bekommt die Aufnahme und die erkannte Akkordliste und liefert strukturiert zurück:
+
+- **Formteile** (Intro, Strophe, Pre-Refrain, Refrain, Bridge, Solo, Zwischenspiel, Outro). Sie gliedern das Leadsheet und stehen als Cue-Marker im MIDI.
+- **Tonart**: Sie wird nur bei mindestens 80 % Sicherheit übernommen.
+- **Korrekturen** einzelner Akkorde mit Sicherheit und Begründung. Ab `--gemini-min-confidence` (Standard 0,75) ersetzt Gemini den Akkord, darunter landet der Vorschlag nur in den Alternativen. Der ursprüngliche Akkord bleibt immer als Alternative erhalten.
+- Einen **Kurzkommentar** zur Harmonik, der unten auf dem Leadsheet steht.
+
+Der Key wird aus `--gemini-key`, `GEMINI_API_KEY`/`GOOGLE_API_KEY` oder `%APPDATA%\PianoSongwriterStudio\config.json` gelesen. Ohne Key oder bei einem Fehler läuft alles ohne Prüfung weiter.
 
 ## Wie die DSP-Erkennung arbeitet
 

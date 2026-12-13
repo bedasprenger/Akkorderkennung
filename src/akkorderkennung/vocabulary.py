@@ -265,3 +265,46 @@ def closest_quality(ivs: set[int], has_seventh: bool = False) -> str:
         if score > best_score:
             best, best_score = q, score
     return best
+
+
+# --------------------------------------------------------------------------
+# Akkordsymbole einlesen ("Cmaj7", "F#m7b5", "Eb/G", "G7(b9)") – wie in Piano Songwriter Studio
+# --------------------------------------------------------------------------
+QUALITY_ALIASES = {
+    "maj": "", "major": "", "M": "", "min": "m", "mi": "m", "-": "m",
+    "M7": "maj7", "Maj7": "maj7", "Δ": "maj7", "Δ7": "maj7", "j7": "maj7", "ma7": "maj7",
+    "M9": "maj9", "Maj9": "maj9", "Δ9": "maj9", "ma9": "maj9", "M13": "maj13", "Maj13": "maj13",
+    "min7": "m7", "mi7": "m7", "-7": "m7", "min9": "m9", "-9": "m9", "min11": "m11",
+    "ø": "m7b5", "ø7": "m7b5", "m7(b5)": "m7b5", "-7b5": "m7b5", "half-dim": "m7b5",
+    "°": "dim", "o": "dim", "°7": "dim7", "o7": "dim7",
+    "+": "aug", "sus": "sus4", "7sus": "7sus4", "9sus": "9sus4",
+    "add2": "add9", "2": "add9", "madd2": "madd9", "m(add9)": "madd9", "(add9)": "add9",
+    "6/9": "69", "6add9": "69", "m(maj7)": "mmaj7", "mM7": "mmaj7",
+    "7(b9)": "7b9", "7(#9)": "7#9", "7(b13)": "7b13", "7(#11)": "7#11",
+    "11": "9sus4", "13sus": "9sus4", "13sus4": "9sus4", "7b9b13": "7alt", "7#9b13": "7alt", "alt": "7alt",
+    "maj7(#11)": "maj7#11", "m7(11)": "m11", "dom7": "7", "5": "", "N.C.": "N",
+}
+
+
+def parse_symbol(symbol: str) -> tuple[int | None, str, int | None] | None:
+    """'Cmaj7', 'F#m7b5', 'Eb/G', 'H7' -> (root, Qualität, bass); 'N.C.' -> (None, 'N', None)."""
+    import re
+    if not isinstance(symbol, str):
+        return None
+    s = symbol.strip().replace("♭", "b").replace("♯", "#").replace(" ", "")
+    if s.upper() in ("N", "N.C.", "NC", "X"):
+        return None, "N", None
+    m = re.match(r"^([A-Ha-h])([#b]?)(.*?)(?:/([A-Ha-h][#b]?))?$", s)
+    if not m:
+        return None
+    letter = "B" if m.group(1).upper() == "H" else m.group(1).upper()
+    root = _parse_note(letter + m.group(2))
+    bass = _parse_note(("B" if m.group(4)[0].upper() == "H" else m.group(4)[0].upper()) + m.group(4)[1:]) \
+        if m.group(4) else root
+    q = m.group(3) or ""
+    for cand in (q, q.replace("(", "").replace(")", "").replace(",", "")):
+        if cand in QUALITIES:
+            return root, cand, bass
+        if cand in QUALITY_ALIASES:
+            return root, QUALITY_ALIASES[cand], bass
+    return None

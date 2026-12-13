@@ -76,6 +76,13 @@ def keyboard_svg(lh, rh, lo: int, hi: int) -> str:
     return "".join(parts)
 
 
+def section_at(sections: list[dict], t: float) -> str:
+    for sec in sections:
+        if sec["start"] <= t < sec["end"]:
+            return sec["name"]
+    return ""
+
+
 def _row_signature(bars) -> tuple:
     return tuple(tuple((c.beat, c.beats, c.root, c.quality, c.bass) for c in b.chords) for b in bars)
 
@@ -95,20 +102,32 @@ def _chord_cell(ch: BarChord, tonic: int, mode: str, lo: int, hi: int, show_kb: 
 
 def build_leadsheet_html(grid: BarGrid, title: str, tonic: int, mode: str, *,
                          subtitle: str = "", source: str = "", bars_per_row: int = 4,
-                         keyboards: bool = True, auto_print: bool = False) -> str:
+                         keyboards: bool = True, auto_print: bool = False,
+                         sections: list[dict] | None = None, comment: str = "") -> str:
     notes = [n for b in grid.bars for c in b.chords for n in c.lh + c.rh]
     notes += [n for fc in grid.intro for n in fc.chord.lh + fc.chord.rh]
     lo = (min(notes) // 12 * 12) if notes else 36
     hi = (max(notes) // 12 * 12 + 11) if notes else 83
 
-    rows = [grid.bars[i:i + bars_per_row] for i in range(0, len(grid.bars), bars_per_row)]
-    # Gleiche aufeinanderfolgende Zeilen als Wiederholung zusammenfassen
-    grouped: list[tuple[list, int]] = []
-    for r in rows:
-        if grouped and len(r) == bars_per_row and _row_signature(grouped[-1][0]) == _row_signature(r):
-            grouped[-1] = (grouped[-1][0], grouped[-1][1] + 1)
+    # Takte nach Formteilen gruppieren (falls bekannt), darin Zeilen zu bars_per_row
+    runs: list[tuple[str, list]] = []
+    for bar in grid.bars:
+        name = section_at(sections or [], (bar.start + bar.end) / 2)
+        if runs and runs[-1][0] == name:
+            runs[-1][1].append(bar)
         else:
-            grouped.append((r, 1))
+            runs.append((name, [bar]))
+
+    def grouped_rows(bars):
+        rows = [bars[i:i + bars_per_row] for i in range(0, len(bars), bars_per_row)]
+        # Gleiche aufeinanderfolgende Zeilen als Wiederholung zusammenfassen
+        grouped: list[tuple[list, int]] = []
+        for r in rows:
+            if grouped and len(r) == bars_per_row and _row_signature(grouped[-1][0]) == _row_signature(r):
+                grouped[-1] = (grouped[-1][0], grouped[-1][1] + 1)
+            else:
+                grouped.append((r, 1))
+        return grouped
 
     body = []
     if grid.intro:
@@ -123,8 +142,18 @@ def build_leadsheet_html(grid: BarGrid, title: str, tonic: int, mode: str, *,
         for i in range(0, len(cells), bars_per_row):
             body.append(f'<div class="row" style="grid-template-columns:repeat({bars_per_row},minmax(0,1fr))">'
                         f'{"".join(cells[i:i + bars_per_row])}</div>')
-        body.append(f'<div class="sec">Im Takt ({grid.meter}/4, ♩ = {grid.bpm:.0f})</div>')
-    for r, times in grouped:
+        if not sections:
+            body.append(f'<div class="sec">Im Takt ({grid.meter}/4, ♩ = {grid.bpm:.0f})</div>')
+    rows_html = []
+    for name, bars in runs:
+        if name:
+            rows_html.append((f'<div class="sec">{html.escape(name)}</div>', 1))
+        for r, times in grouped_rows(bars):
+            rows_html.append((r, times))
+    for r, times in rows_html:
+        if isinstance(r, str):
+            body.append(r)
+            continue
         cells = []
         for k, bar in enumerate(r):
             inner = "".join(_chord_cell(c, tonic, mode, lo, hi, keyboards) for c in bar.chords)
@@ -172,6 +201,7 @@ def build_leadsheet_html(grid: BarGrid, title: str, tonic: int, mode: str, *,
   .rep-end {{ border-right: 4px double #1d1d1f !important; }}
   .times {{ position: absolute; right: -2px; top: -12px; font-size: 9pt; font-weight: 700; }}
   .sec {{ font-size: 9pt; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; margin: 8px 0 3px; }}
+  .comment {{ font-size: 8.5pt; color: #333; margin: 6px 0 0; }}
   .free {{ border-left-style: dashed; }}
   .free:last-child {{ border-right-style: dashed; }}
   .num {{ font-size: 7pt; color: #888; display: flex; justify-content: space-between; }}
@@ -200,5 +230,6 @@ def build_leadsheet_html(grid: BarGrid, title: str, tonic: int, mode: str, *,
 <footer><span class="dot" style="background:#3b82f6"></span> linke Hand (Bass + Oktave) &nbsp;
 <span class="dot" style="background:#f5a524"></span> rechte Hand (Voicing) &nbsp;·&nbsp; Stufen bezogen auf {key}
 {(" · Quelle: " + html.escape(source)) if source else ""}
+{('<p class="comment">' + html.escape(comment) + '</p>') if comment else ''}
 <div class="lines"></div></footer>
 </div>{script}</body></html>"""

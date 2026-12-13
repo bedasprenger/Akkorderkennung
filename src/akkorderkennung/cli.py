@@ -31,6 +31,13 @@ def main(argv: list[str] | None = None) -> int:
     g.add_argument("--meter", type=int, choices=[3, 4], help="Taktart erzwingen (sonst automatisch)")
     g.add_argument("--tempo-factor", type=float, choices=[0.5, 1.0, 2.0],
                    help="erkanntes Tempo halbieren/verdoppeln (sonst automatisch)")
+    gg = p.add_argument_group("Gemini (optional)")
+    gg.add_argument("--gemini", action="store_true",
+                    help="Ergebnis von Gemini gegenhören lassen (Formteile, Tonart, Korrekturen)")
+    gg.add_argument("--gemini-key", help="API-Key (sonst GEMINI_API_KEY oder config.json von Piano Songwriter Studio)")
+    gg.add_argument("--gemini-model", default="gemini-3.8-flash")
+    gg.add_argument("--gemini-min-confidence", type=float, default=0.75,
+                    help="Korrekturen erst ab dieser Sicherheit übernehmen (darunter nur als Alternative)")
     args = p.parse_args(argv)
 
     cfg = DecoderConfig(min_duration=args.min_duration)
@@ -48,6 +55,15 @@ def main(argv: list[str] | None = None) -> int:
     except AudioError as exc:
         print(f"Fehler: {exc}", file=sys.stderr)
         return 2
+    if args.gemini:
+        from .gemini_review import GeminiError, find_api_key, review
+        audio = args.input if not args.input.lower().endswith(".json") else a.path
+        try:
+            log = review(a, audio, find_api_key(args.gemini_key), args.gemini_model,
+                         args.gemini_min_confidence)
+            print(f"Gemini ({args.gemini_model}): {len(log)} Hinweise", file=sys.stderr)
+        except GeminiError as exc:
+            print(f"Gemini nicht verfügbar, Ergebnis ohne Prüfung: {exc}", file=sys.stderr)
     if args.export:
         from .sheet import export_sheet
         files = export_sheet(a, args.export, title=args.title, meter=args.meter,

@@ -6,3 +6,5 @@ soundfile>=0.12
 mido>=1.3
 # Optional für --backend ml/hybrid (zieht PyTorch, ca. 200 MB als CPU-Version):
 #   pip install lv-chordia audioop-lts
+# Optional für --gemini (Gemini als Gegenleser, eigener API-Key):
+#   pip install google-genai

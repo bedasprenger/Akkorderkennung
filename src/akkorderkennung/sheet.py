@@ -22,6 +22,9 @@ def export_sheet(a: Analysis, out_dir: str, title: str | None = None, meter: int
     midi_path = out / f"{base}.mid"
     html_path.write_text(build_leadsheet_html(grid, title, a.tonic, a.mode,
                                               subtitle=f"Akkorderkennung ({a.backend})",
-                                              source=Path(a.path).name), encoding="utf-8")
-    export_midi(grid, str(midi_path), title, a.tonic, a.mode)
+                                              source=Path(a.path).name, sections=a.sections,
+                                              comment=" ".join(n[8:] for n in a.notes
+                                                               if n.startswith("Gemini: "))),
+                         encoding="utf-8")
+    export_midi(grid, str(midi_path), title, a.tonic, a.mode, sections=a.sections)
     return [str(html_path), str(midi_path)]

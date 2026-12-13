@@ -23,6 +23,8 @@ class Analysis:
     segments: list[ChordSegment]
     backend: str = "dsp"
     notes: list[str] = field(default_factory=list)
+    sections: list[dict] = field(default_factory=list)   # [{"name", "start", "end"}], z. B. von Gemini
+    gemini_log: list[str] = field(default_factory=list)
 
     @property
     def key_name(self) -> str:

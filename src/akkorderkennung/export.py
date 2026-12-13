@@ -16,9 +16,15 @@ def to_table(a: Analysis) -> str:
              f"Tonart:  {a.key_name}   Tempo: {a.tempo:.0f} BPM   Stimmung: {a.tuning_cents:+.0f} Cent",
              "",
              f"{'Start':>8} {'Ende':>8}  {'Akkord':<12} {'MIREX':<16} {'Sicherheit':>10}"]
+    sec_at = {round(x["start"], 2): x["name"] for x in a.sections}
     for s in a.segments:
+        for st in [k for k in sec_at if k <= s.start]:
+            lines.append(f"  [{sec_at.pop(st)}]")
         lines.append(f"{_fmt_time(s.start):>8} {_fmt_time(s.end):>8}  "
                      f"{s.symbol(a.tonic, a.mode):<12} {s.mirex():<16} {s.confidence:>9.0%}")
+    if a.gemini_log:
+        lines += ["", "Gemini:"] + [f"  {x}" for x in a.gemini_log]
+    lines += [f"  {n}" for n in a.notes if n.startswith("Gemini: ")]
     return "\n".join(lines)
 
 
@@ -39,6 +45,8 @@ def to_dict(a: Analysis) -> dict:
             "confidence": round(s.confidence, 3), "alternatives": s.alternatives,
         } for s in a.segments],
         "notes": a.notes,
+        "sections": a.sections,
+        "gemini_log": a.gemini_log,
     }
 
 
@@ -54,7 +62,8 @@ def from_dict(d: dict) -> Analysis:
     return Analysis(path=d["file"], duration=d["duration"], tempo=d["tempo"], beats=d["beats"],
                     tuning_cents=d.get("tuning_cents", 0.0), tonic=d["key"]["tonic"],
                     mode=d["key"]["mode"], segments=segs, backend=d.get("backend", "dsp"),
-                    notes=d.get("notes", []))
+                    notes=d.get("notes", []), sections=d.get("sections", []),
+                    gemini_log=d.get("gemini_log", []))
 
 
 def load_json(path: str) -> Analysis:
