@@ -9,7 +9,7 @@ Tastaturbildern für Pianisten (später auch Android und iOS).
 
 ## Windows-Programm
 
-**Bauen:** Repo als ZIP herunterladen und entpacken (oder `git clone`), dann `build_exe.bat` doppelklicken. Das Skript sucht Python 3.13 (alternativ 3.12 oder 3.14), legt `.venv` an, installiert alles aus `requirements-app.txt` inklusive PyTorch (CPU) und baut mit PyInstaller den Ordner `dist\Akkorderkennung\`. Darin startet `Akkorderkennung.exe`. Der erste Build dauert einige Minuten. Den ganzen Ordner kann man an einen beliebigen Ort kopieren.
+**Bauen:** Repo als ZIP herunterladen und entpacken (oder `git clone`), dann `build_exe.bat` doppelklicken. Das Skript sucht Python 3.13 (alternativ 3.12, 3.14 oder 3.15), legt `.venv` an, installiert alles aus `requirements-app.txt` inklusive PyTorch (CPU) und baut mit PyInstaller den Ordner `dist\Akkorderkennung\`. Darin startet `Akkorderkennung.exe`. Der erste Build dauert einige Minuten. Den ganzen Ordner kann man an einen beliebigen Ort kopieren.
 
 **Ohne Build testen:** `python -m venv .venv`, `.venv\Scripts\activate`, `pip install -r requirements-app.txt`, dann `Akkorderkennung.pyw` doppelklicken oder `python Akkorderkennung.pyw`.
 

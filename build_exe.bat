@@ -13,11 +13,11 @@ echo.
 echo  === Akkorderkennung - Build ===
 echo.
 
-REM --- Python finden: bevorzugt 3.13, dann 3.12 und 3.14 (PyTorch-Wheels) ---
+REM --- Python finden: bevorzugt 3.13, dann 3.12, 3.14 und 3.15 ---
 set "PY="
 where py >nul 2>nul
 if errorlevel 1 goto nolauncher
-for %%V in (3.13 3.12 3.14) do (
+for %%V in (3.13 3.12 3.14 3.15) do (
     if not defined PY (
         py -%%V -c "import sys" >nul 2>nul && set "PY=py -%%V"
     )
@@ -32,7 +32,7 @@ set "PYVER="
 for /f %%v in ('%PY% -c "import sys;print(sys.version_info[0]*100+sys.version_info[1])"') do set "PYVER=%%v"
 if not defined PYVER goto nopython
 if %PYVER% LSS 312 goto badversion
-if %PYVER% GTR 314 goto badversion
+if %PYVER% GTR 315 goto badversion
 echo  Verwende: %PY%
 %PY% --version
 
@@ -63,6 +63,8 @@ echo  [2/3] Installiere Pakete aus requirements-app.txt (beim ersten Mal einige 
 python -m pip install --upgrade pip
 python -m pip uninstall -y pygame >nul 2>nul
 python -m pip install --only-binary=:all: -r requirements-app.txt
+if errorlevel 1 goto piperror
+python -m pip install --only-binary=:all: --no-deps "lv-chordia>=1.1"
 if errorlevel 1 goto piperror
 
 REM --- Laufendes Programm beenden, sonst ist der alte Ordner gesperrt ---
@@ -104,8 +106,7 @@ exit /b 1
 
 :badversion
 echo.
-echo  FEHLER: Gefunden wurde Python %PYVER:~0,1%.%PYVER:~1% - unterstuetzt sind 3.12 bis 3.14
-echo  (wegen PyTorch). Empfohlen: Python 3.13.
+echo  FEHLER: Gefunden wurde Python %PYVER:~0,1%.%PYVER:~1% - unterstuetzt sind 3.12 bis 3.15.
 echo.
 pause
 exit /b 1

@@ -1,4 +1,4 @@
-# Akkorderkennung – Windows-Programm. Alle Pakete gibt es als fertige Windows-Wheels (Python 3.12–3.14).
+# Akkorderkennung – Windows-Programm. Alle Pakete gibt es als fertige Windows-Wheels für Python 3.12 bis 3.15.
 numpy>=2.1
 scipy>=1.13
 librosa>=0.11
@@ -6,6 +6,11 @@ soundfile>=0.12
 mido>=1.3
 customtkinter>=5.2     # Oberfläche (wie Piano Songwriter Studio)
 pygame-ce>=2.5.2       # Wiedergabe
-lv-chordia>=1.1        # Vortrainiertes Erkennungsmodell (zieht PyTorch, CPU-Version ca. 130 MB)
+# Abhängigkeiten des Erkennungsmodells lv-chordia (das Modell selbst installiert build_exe.bat
+# mit --no-deps, weil h5py nur fürs Training nötig ist und es für Python 3.15 noch kein Wheel gibt)
+torch>=2.4             # PyTorch, CPU-Version (ca. 130 MB)
+joblib>=1.3
+pretty-midi>=0.2.10
+pydub>=0.25
 audioop-lts>=0.2; python_version >= "3.13"
 pyinstaller>=6.11

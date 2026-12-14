@@ -16,8 +16,25 @@ from .features import extract
 from .key import estimate_key
 
 
+def _ensure_h5py() -> None:
+    """lv-chordia importiert h5py nur für Trainingsdaten. Für neue Python-Versionen
+    (z. B. 3.15 unter Windows) gibt es teils noch kein h5py-Wheel: dann ein Platzhalter."""
+    import sys
+    import types
+    try:
+        import h5py  # noqa: F401
+    except ImportError:
+        stub = types.ModuleType("h5py")
+
+        def _missing(*_a, **_k):
+            raise RuntimeError("h5py wird nur zum Training von lv-chordia gebraucht.")
+        stub.File = _missing
+        sys.modules["h5py"] = stub
+
+
 def available() -> bool:
     try:
+        _ensure_h5py()
         import lv_chordia  # noqa: F401
         return True
     except Exception:  # noqa: BLE001
@@ -31,6 +48,7 @@ def analyze(path: str, cfg: DecoderConfig | None = None, do_simplify: bool = Fal
     cfg = cfg or DecoderConfig()
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")
+        _ensure_h5py()
         from lv_chordia import chord_recognition
         raw = chord_recognition(str(path), vocabulary)
     segs: list[ChordSegment] = []
