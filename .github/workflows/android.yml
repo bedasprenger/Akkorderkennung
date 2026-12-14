@@ -27,7 +27,8 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - uses: android-actions/setup-android@v3
+      - name: Android-Plattform (Runner hat das SDK vorinstalliert)
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37" > /dev/null || true
       - name: Abhängigkeiten
         run: npm ci
       - name: Tests (Takte, Leadsheet, MIDI wie Windows)
