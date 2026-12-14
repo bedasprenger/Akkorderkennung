@@ -1,0 +1,55 @@
+name: Android-APK
+
+on:
+  push:
+    paths:
+      - "mobile/**"
+      - ".github/workflows/android.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: mobile/package-lock.json
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Android-Plattform (Runner hat das SDK vorinstalliert)
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37" > /dev/null || true
+      - name: Abhängigkeiten
+        run: npm ci
+      - name: Tests (Takte, Leadsheet, MIDI wie Windows)
+        run: node test/compare_sheet.mjs --ci
+      - name: Web-App ins Android-Projekt kopieren
+        run: node tools/copy-libs.mjs && npx cap sync android
+      - name: APK bauen
+        working-directory: mobile/android
+        run: chmod +x gradlew && ./gradlew assembleDebug --no-daemon
+      - name: APK umbenennen
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk Akkorderkennung.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Akkorderkennung-apk
+          path: mobile/Akkorderkennung.apk
+      - name: Als Release „android-latest“ veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete android-latest --yes --cleanup-tag || true
+          gh release create android-latest Akkorderkennung.apk \
+            --target "${GITHUB_SHA}" --prerelease \
+            --title "Android-App (neuester Stand, ${GITHUB_REF_NAME})" \
+            --notes "Akkorderkennung.apk herunterladen und auf dem Handy öffnen. Gebaut aus ${GITHUB_SHA::7}."

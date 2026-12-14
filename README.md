@@ -5,7 +5,7 @@ Erkennt Akkorde in Audiodateien (WAV, MP3, FLAC, OGG), auch erweiterte Akkorde
 mit dem richtigen Basston. Ziel ist ein Windows-Übungsprogramm mit Leadsheet und
 Tastaturbildern für Pianisten (später auch Android und iOS).
 
-**Stand:** Alle vier Schritte für Windows sind umgesetzt: Erkennung, Leadsheet und Klavier-MIDI sowie das Übungsprogramm. Android und iOS folgen später.
+**Stand:** Alle vier Schritte für Windows sind umgesetzt: Erkennung, Leadsheet und Klavier-MIDI sowie das Übungsprogramm. Dazu gibt es eine **Android-App** mit demselben Funktionsumfang und derselben Erkennung: siehe [mobile/README.md](mobile/README.md), fertige APK unter [Releases → android-latest](https://github.com/bedasprenger/Akkorderkennung/releases/tag/android-latest). iOS folgt später.
 
 ## Windows-Programm
 

@@ -1,0 +1,8 @@
+{
+  "appId": "de.bedasprenger.akkorderkennung",
+  "appName": "Akkorderkennung",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#15161a"
+  }
+}

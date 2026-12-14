@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#15161a">
+<title>Akkorderkennung</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<!-- Bibliothek -->
+<section id="library" class="screen">
+  <header class="lib-head">
+    <h1>Akkorderkennung</h1>
+    <p class="muted">Akkorde erkennen, mitlesen und üben</p>
+  </header>
+  <button id="btnOpen" class="primary big">📂 Song öffnen</button>
+  <p class="muted small">MP3, WAV, M4A, OGG oder FLAC. Die Erkennung läuft direkt auf dem Handy, ohne Internet.</p>
+  <h2 id="recentHead" class="sec hidden">Zuletzt geöffnet</h2>
+  <ul id="recent" class="recent"></ul>
+  <input id="fileInput" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg,.flac,.aac" hidden>
+</section>
+
+<!-- Übungsansicht -->
+<section id="practice" class="screen hidden">
+  <div class="sticky">
+    <div class="topbar">
+      <button id="btnBack" class="icon" aria-label="Zur Bibliothek">‹</button>
+      <div class="title-wrap"><div id="songTitle" class="song-title"></div><div id="info" class="muted small"></div></div>
+      <button id="btnMenu" class="icon" aria-label="Menü">⋮</button>
+    </div>
+    <div class="now">
+      <div class="now-left">
+        <div id="pos" class="muted small">&nbsp;</div>
+        <div id="chord" class="chord">–</div>
+        <div id="roman" class="roman">&nbsp;</div>
+      </div>
+      <div class="now-right">
+        <div class="muted small">als Nächstes</div>
+        <div id="next" class="next">&nbsp;</div>
+        <div id="keys" class="keys muted">&nbsp;</div>
+      </div>
+    </div>
+    <div class="kb-legend small"><span class="lh">■ Linke Hand</span><span class="rh">■ Rechte Hand</span></div>
+    <svg id="kb" class="kb" preserveAspectRatio="none"></svg>
+    <div class="transport">
+      <button id="btnPlay" class="primary play" aria-label="Start/Pause">▶</button>
+      <button id="btnBack5" class="chip">−5 s</button>
+      <button id="btnFwd5" class="chip">+5 s</button>
+      <span id="time" class="time small">0:00.0 / 0:00.0</span>
+    </div>
+    <input id="seek" class="seek" type="range" min="0" max="1000" value="0">
+    <div class="practice-row">
+      <div class="seg" id="speedSeg"></div>
+    </div>
+    <div class="practice-row">
+      <span class="muted small">Loop</span>
+      <button id="btnA" class="chip">A</button>
+      <button id="btnB" class="chip">B</button>
+      <button id="btnLoopPick" class="chip">Takte wählen</button>
+      <label class="switch"><input id="loopOn" type="checkbox"><span></span></label>
+      <span id="loopLabel" class="muted small"></span>
+    </div>
+  </div>
+  <div id="chart" class="chart"></div>
+  <div id="status" class="status small"></div>
+</section>
+
+<!-- Menü -->
+<div id="menu" class="sheet-overlay hidden">
+  <div class="sheet-panel">
+    <button data-act="export" class="menu-item">📄 Leadsheet + MIDI teilen</button>
+    <button data-act="view" class="menu-item">👁 Leadsheet ansehen</button>
+    <button data-act="json" class="menu-item">💾 Analyse teilen (für Windows)</button>
+    <div class="menu-grid">
+      <label>Takt <select id="selMeter"><option value="">Auto</option><option value="4">4/4</option><option value="3">3/4</option></select></label>
+      <label>Puls <select id="selTf"><option value="">Auto</option><option value="0.5">×½</option><option value="1">×1</option><option value="2">×2</option></select></label>
+    </div>
+    <button data-act="reanalyze" class="menu-item">↻ Neu erkennen</button>
+    <button data-act="close" class="menu-item muted">Schließen</button>
+  </div>
+</div>
+
+<!-- Akkord korrigieren -->
+<div id="edit" class="sheet-overlay hidden">
+  <div class="sheet-panel">
+    <div id="editTime" class="muted small center"></div>
+    <div id="editCur" class="edit-cur center"></div>
+    <div class="edit-row">
+      <input id="editInput" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="z. B. Fmaj7/A">
+      <button id="editListen" class="chip">▶ Anhören</button>
+    </div>
+    <div id="editHint" class="muted small center">z. B. Cmaj7, F#m7b5, G7/B, Bb9, N.C.</div>
+    <div id="editAlts" class="chips"></div>
+    <div class="muted small">Grundton</div>
+    <div id="editRoots" class="chips"></div>
+    <div class="muted small">Akkordtyp</div>
+    <div id="editQual" class="chips"></div>
+    <div class="edit-actions">
+      <button id="editApply" class="primary">Übernehmen</button>
+      <button id="editCancel" class="chip">Abbrechen</button>
+    </div>
+  </div>
+</div>
+
+<!-- Fortschritt -->
+<div id="busy" class="busy hidden">
+  <div class="busy-box">
+    <div id="busyText">Erkenne Akkorde …</div>
+    <div class="bar-outer"><div id="busyBar" class="bar-inner"></div></div>
+    <div class="muted small" id="busyHint">Das dauert beim ersten Öffnen etwa eine Minute. Danach ist der Song sofort da.</div>
+  </div>
+</div>
+
+<!-- Leadsheet-Vorschau -->
+<div id="viewer" class="viewer hidden">
+  <div class="viewer-bar"><button id="viewerClose" class="chip">✕ Schließen</button><span class="muted small">Zum Drucken: „Leadsheet + MIDI teilen“ und in Chrome öffnen</span></div>
+  <iframe id="viewerFrame" title="Leadsheet"></iframe>
+</div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
