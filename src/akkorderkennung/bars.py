@@ -17,6 +17,7 @@ class BarChord:
     bass: int | None
     lh: list[int] = field(default_factory=list)
     rh: list[int] = field(default_factory=list)
+    seg_index: int = -1        # Index des zugrunde liegenden Analyse-Abschnitts (für Korrekturen)
 
     @property
     def is_n(self) -> bool:
@@ -183,7 +184,8 @@ def build_bars(segs: list[ChordSegment], beats: list[float], duration: float,
             elif seg is None:
                 chords.append(BarChord(j, min(step, m - j), None, "N", None))
             else:
-                chords.append(BarChord(j, min(step, m - j), seg.root, seg.quality, seg.bass))
+                chords.append(BarChord(j, min(step, m - j), seg.root, seg.quality, seg.bass,
+                                       seg_index=segs.index(seg)))
         bars.append(Bar(len(bars) + 1, times, end, chords))
         k += m
         if end >= duration:
@@ -193,11 +195,11 @@ def build_bars(segs: list[ChordSegment], beats: list[float], duration: float,
     free = bool(b[0] > max(FREE_INTRO_MIN, 4 * float(np.median(np.diff(b)))))
     min_len = 0.3 if free else max(0.3, 0.9 * ibi)   # Auftakt: mindestens ein Beat
     intro = []
-    for sg in segs:
+    for si, sg in enumerate(segs):
         a_t, e_t = sg.start, min(sg.end, first)
         if sg.is_n or e_t - a_t < min_len or a_t >= first:
             continue
-        intro.append(FreeChord(a_t, e_t, BarChord(0, m, sg.root, sg.quality, sg.bass)))
+        intro.append(FreeChord(a_t, e_t, BarChord(0, m, sg.root, sg.quality, sg.bass, seg_index=si)))
     # Leere Schluss-Takte entfernen
     while bars and all(c.is_n for c in bars[-1].chords):
         bars.pop()

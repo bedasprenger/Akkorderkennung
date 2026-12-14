@@ -5,9 +5,33 @@ Erkennt Akkorde in Audiodateien (WAV, MP3, FLAC, OGG), auch erweiterte Akkorde
 mit dem richtigen Basston. Ziel ist ein Windows-Übungsprogramm mit Leadsheet und
 Tastaturbildern für Pianisten (später auch Android und iOS).
 
-**Stand:** Schritte 1 bis 3 von 4 (Erkennung, Gemini-Gegenleser, Leadsheet und Klavier-MIDI). Es fehlt das Windows-Programm.
+**Stand:** Alle vier Schritte für Windows sind umgesetzt: Erkennung, Leadsheet und Klavier-MIDI sowie das Übungsprogramm. Android und iOS folgen später.
 
-## Schnellstart
+## Windows-Programm
+
+**Bauen:** Repo als ZIP herunterladen und entpacken (oder `git clone`), dann `build_exe.bat` doppelklicken. Das Skript sucht Python 3.13 (alternativ 3.12 oder 3.14), legt `.venv` an, installiert alles aus `requirements-app.txt` inklusive PyTorch (CPU) und baut mit PyInstaller den Ordner `dist\Akkorderkennung\`. Darin startet `Akkorderkennung.exe`. Der erste Build dauert einige Minuten. Den ganzen Ordner kann man an einen beliebigen Ort kopieren.
+
+**Ohne Build testen:** `python -m venv .venv`, `.venv\Scripts\activate`, `pip install -r requirements-app.txt`, dann `Akkorderkennung.pyw` doppelklicken oder `python Akkorderkennung.pyw`.
+
+**Bedienung:**
+
+| Aktion | So geht's |
+|---|---|
+| Song laden | 📂 Audio öffnen (MP3, WAV, FLAC, OGG, M4A). Die Erkennung läuft im Hintergrund, mit dem Modell etwa 30 Sekunden. Das Ergebnis wird gespeichert, sodass der Song beim nächsten Öffnen sofort da ist. |
+| Abspielen | ▶ oder Leertaste. Mit ←/→ springst du 5 s zurück oder vor, ein Klick auf einen Takt springt dorthin. |
+| Mitlesen | Groß der aktuelle Akkord mit Stufe, daneben der nächste Akkord samt Countdown, darunter die Klaviatur (blau = linke Hand, gold = rechte Hand) und die Tastennamen |
+| Langsamer üben | Tempo 50 bis 100 %. Die Tonhöhe bleibt gleich, die gedehnte Fassung wird einmal im Hintergrund berechnet. |
+| Loop | Shift-Klick auf einen Takt wählt ihn als Loop, ein zweiter Shift-Klick erweitert den Bereich. Alternativ geht es mit A/B während der Wiedergabe (auf Taktgrenzen gerundet). Der Schalter „an“ aktiviert den Loop. |
+| Akkord korrigieren | Rechtsklick auf einen Takt. Du kannst ein Symbol eingeben (z. B. `Fmaj7/A`, `Bb9`, `N.C.`) oder eine Alternative wählen und mit ▶ anhören. Die Korrektur wird automatisch gespeichert, der alte Akkord bleibt als Alternative erhalten. |
+| Taktart/Puls | Mit „Takt“ (Auto/4/4/3/4) und „Puls“ (×½/×1/×2) korrigierst du das Raster, wenn die Erkennung daneben liegt |
+| Export | 📄 Leadsheet + MIDI erzeugt beides in einem Ordner und öffnet das Leadsheet im Browser (dort als PDF drucken) |
+| Neu erkennen | ↻ Neu erkennen verwirft die gespeicherte Analyse, mit „Erkennung“ wählst du Modell oder Signalanalyse |
+
+Einstellungen und gespeicherte Analysen liegen unter `%APPDATA%\Akkorderkennung`.
+
+## Kommandozeile
+
+### Schnellstart
 
 ```bat
 python -m venv .venv
@@ -40,7 +64,7 @@ Optionen:
 | `--simplify` | Ausgabe auf Dreiklänge und Septakkorde vereinfachen |
 | `--triads-sevenths-only` | nur Dreiklänge und Septakkorde erkennen |
 
-## Gemini als Gegenleser (optional)
+## Gemini als Gegenleser (optional, nur Kommandozeile)
 
 ```bat
 pip install -e .[gemini]

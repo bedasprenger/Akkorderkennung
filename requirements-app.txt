@@ -1,0 +1,11 @@
+# Akkorderkennung – Windows-Programm. Alle Pakete gibt es als fertige Windows-Wheels (Python 3.12–3.14).
+numpy>=2.1
+scipy>=1.13
+librosa>=0.11
+soundfile>=0.12
+mido>=1.3
+customtkinter>=5.2     # Oberfläche (wie Piano Songwriter Studio)
+pygame-ce>=2.5.2       # Wiedergabe
+lv-chordia>=1.1        # Vortrainiertes Erkennungsmodell (zieht PyTorch, CPU-Version ca. 130 MB)
+audioop-lts>=0.2; python_version >= "3.13"
+pyinstaller>=6.11
