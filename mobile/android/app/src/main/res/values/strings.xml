@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Akkorderkennung</string>
+    <string name="title_activity_main">Akkorderkennung</string>
+    <string name="package_name">de.bedasprenger.akkorderkennung</string>
+    <string name="custom_url_scheme">de.bedasprenger.akkorderkennung</string>
+</resources>

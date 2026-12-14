@@ -1,0 +1,6998 @@
+{
+"None_None": {
+"meter": 4,
+"bpm": 107.71992818671413,
+"pickup": 1.254,
+"free_intro": false,
+"intro": [
+{
+"start": 0.0,
+"end": 1.254,
+"chord": {
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+48,
+60
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 0
+}
+}
+],
+"bars": [
+{
+"number": 1,
+"beat_times": [
+1.254,
+1.811,
+2.368,
+2.926
+],
+"end": 3.483,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+48,
+60
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 0
+}
+]
+},
+{
+"number": 2,
+"beat_times": [
+3.483,
+4.04,
+4.598,
+5.155
+],
+"end": 5.712,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 1
+}
+]
+},
+{
+"number": 3,
+"beat_times": [
+5.712,
+6.269,
+6.827,
+7.384
+],
+"end": 7.941,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 1
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 9,
+"quality": "m",
+"bass": 9,
+"lh": [
+45,
+57
+],
+"rh": [
+64,
+69,
+72
+],
+"seg_index": 2
+}
+]
+},
+{
+"number": 4,
+"beat_times": [
+7.941,
+8.499,
+9.056,
+9.567
+],
+"end": 10.17,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 9,
+"quality": "m",
+"bass": 9,
+"lh": [
+45,
+57
+],
+"rh": [
+64,
+69,
+72
+],
+"seg_index": 2
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 3
+}
+]
+},
+{
+"number": 5,
+"beat_times": [
+10.17,
+10.728,
+11.285,
+11.842
+],
+"end": 12.399,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 3
+}
+]
+},
+{
+"number": 6,
+"beat_times": [
+12.399,
+12.957,
+13.514,
+14.071
+],
+"end": 14.629,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 10,
+"quality": "maj7",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+62,
+65,
+69,
+70
+],
+"seg_index": 4
+}
+]
+},
+{
+"number": 7,
+"beat_times": [
+14.629,
+15.186,
+15.766,
+16.324
+],
+"end": 16.881,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 10,
+"quality": "maj7",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+62,
+65,
+69,
+70
+],
+"seg_index": 4
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 3,
+"quality": "maj7",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+74,
+75
+],
+"seg_index": 5
+}
+]
+},
+{
+"number": 8,
+"beat_times": [
+16.881,
+17.438,
+17.995,
+18.506
+],
+"end": 19.11,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 3,
+"quality": "maj7",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+74,
+75
+],
+"seg_index": 5
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 8,
+"quality": "maj7",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+67,
+68,
+72,
+75
+],
+"seg_index": 6
+}
+]
+},
+{
+"number": 9,
+"beat_times": [
+19.11,
+19.667,
+20.225,
+20.782
+],
+"end": 21.339,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 8,
+"quality": "maj7",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+67,
+68,
+72,
+75
+],
+"seg_index": 6
+}
+]
+},
+{
+"number": 10,
+"beat_times": [
+21.339,
+21.896,
+22.454,
+23.011
+],
+"end": 23.568,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 1,
+"quality": "maj7",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+65,
+68,
+72,
+73
+],
+"seg_index": 7
+}
+]
+},
+{
+"number": 11,
+"beat_times": [
+23.568,
+24.126,
+24.683,
+25.24
+],
+"end": 25.797,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 1,
+"quality": "maj7",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+65,
+68,
+72,
+73
+],
+"seg_index": 7
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+50,
+62
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 8
+}
+]
+},
+{
+"number": 12,
+"beat_times": [
+25.797,
+26.355,
+26.912,
+27.423
+],
+"end": 28.026,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+52,
+64
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 9
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 10
+}
+]
+},
+{
+"number": 13,
+"beat_times": [
+28.026,
+28.584,
+29.141,
+29.698
+],
+"end": 30.256,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 10
+}
+]
+},
+{
+"number": 14,
+"beat_times": [
+30.256,
+30.836,
+31.393,
+31.951
+],
+"end": 32.508,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+38,
+50
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 11
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+40,
+52
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 12
+}
+]
+},
+{
+"number": 15,
+"beat_times": [
+32.508,
+33.065,
+33.622,
+34.18
+],
+"end": 34.737,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+40,
+52
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 12
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 13
+}
+]
+},
+{
+"number": 16,
+"beat_times": [
+34.737,
+35.294,
+35.852,
+36.409
+],
+"end": 36.966,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 13
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 14
+}
+]
+},
+{
+"number": 17,
+"beat_times": [
+36.966,
+37.523,
+38.081,
+38.638
+],
+"end": 39.195,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 14
+}
+]
+},
+{
+"number": 18,
+"beat_times": [
+39.195,
+39.753,
+40.31,
+40.867
+],
+"end": 41.424,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 15
+}
+]
+},
+{
+"number": 19,
+"beat_times": [
+41.424,
+41.982,
+42.539,
+43.096
+],
+"end": 43.654,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 15
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 16
+}
+]
+},
+{
+"number": 20,
+"beat_times": [
+43.654,
+44.211,
+44.768,
+45.325
+],
+"end": 45.883,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 16
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 17
+}
+]
+},
+{
+"number": 21,
+"beat_times": [
+45.883,
+46.44,
+46.997,
+47.554
+],
+"end": 48.112,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 17
+}
+]
+},
+{
+"number": 22,
+"beat_times": [
+48.112,
+48.669,
+49.226,
+49.784
+],
+"end": 50.341,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 18
+}
+]
+},
+{
+"number": 23,
+"beat_times": [
+50.341,
+50.898,
+51.479,
+52.036
+],
+"end": 52.593,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 18
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 19
+}
+]
+},
+{
+"number": 24,
+"beat_times": [
+52.593,
+53.15,
+53.708,
+54.265
+],
+"end": 54.822,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 19
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 8,
+"quality": "",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+68,
+72,
+75
+],
+"seg_index": 20
+}
+]
+},
+{
+"number": 25,
+"beat_times": [
+54.822,
+55.38,
+55.937,
+56.494
+],
+"end": 57.028,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 8,
+"quality": "",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+68,
+72,
+75
+],
+"seg_index": 20
+}
+]
+},
+{
+"number": 26,
+"beat_times": [
+57.028,
+57.609,
+58.166,
+58.723
+],
+"end": 59.281,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 1,
+"quality": "",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+68,
+73,
+77
+],
+"seg_index": 21
+}
+]
+},
+{
+"number": 27,
+"beat_times": [
+59.281,
+59.838,
+60.395,
+60.952
+],
+"end": 61.463,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 1,
+"quality": "",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+68,
+73,
+77
+],
+"seg_index": 21
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+50,
+62
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 22
+}
+]
+},
+{
+"number": 28,
+"beat_times": [
+61.463,
+62.067,
+62.624,
+63.181
+],
+"end": 63.739,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+52,
+64
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 23
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 24
+}
+]
+},
+{
+"number": 29,
+"beat_times": [
+63.739,
+64.296,
+64.853,
+65.411
+],
+"end": 65.921,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 24
+}
+]
+},
+{
+"number": 30,
+"beat_times": [
+65.921,
+66.525,
+67.082,
+67.663
+],
+"end": 68.197,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+38,
+50
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 25
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 4,
+"quality": "m",
+"bass": 4,
+"lh": [
+40,
+52
+],
+"rh": [
+67,
+71,
+76
+],
+"seg_index": 26
+}
+]
+},
+{
+"number": 31,
+"beat_times": [
+68.197,
+68.754,
+69.335,
+69.892
+],
+"end": 70.449,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 4,
+"quality": "m",
+"bass": 4,
+"lh": [
+40,
+52
+],
+"rh": [
+67,
+71,
+76
+],
+"seg_index": 26
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 27
+}
+]
+},
+{
+"number": 32,
+"beat_times": [
+70.449,
+71.007,
+71.564,
+72.121
+],
+"end": 72.678,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 27
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 28
+}
+]
+},
+{
+"number": 33,
+"beat_times": [
+72.678,
+73.236,
+73.793,
+74.35
+],
+"end": 74.884,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 28
+}
+]
+},
+{
+"number": 34,
+"beat_times": [
+74.884,
+75.465,
+76.022,
+76.579
+],
+"end": 77.137,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 29
+}
+]
+},
+{
+"number": 35,
+"beat_times": [
+77.137,
+77.694,
+78.251,
+78.809
+],
+"end": 79.366,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 29
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 30
+}
+]
+},
+{
+"number": 36,
+"beat_times": [
+79.366,
+79.923,
+80.48,
+81.038
+],
+"end": 81.595,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 30
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 31
+}
+]
+},
+{
+"number": 37,
+"beat_times": [
+81.595,
+82.152,
+82.709,
+83.267
+],
+"end": 83.801,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 31
+}
+]
+},
+{
+"number": 38,
+"beat_times": [
+83.801,
+84.381,
+84.939,
+85.496
+],
+"end": 86.053,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 32
+}
+]
+},
+{
+"number": 39,
+"beat_times": [
+86.053,
+86.61,
+87.191,
+87.748
+],
+"end": 88.305,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 32
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 33
+}
+]
+},
+{
+"number": 40,
+"beat_times": [
+88.305,
+88.863,
+89.42,
+89.954
+],
+"end": 90.511,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 33
+},
+{
+"beat": 2,
+"beats": 2,
+"root": null,
+"quality": "N",
+"bass": null,
+"lh": [],
+"rh": [],
+"seg_index": 34
+}
+]
+}
+]
+},
+"3_None": {
+"meter": 3,
+"bpm": 107.71992818671413,
+"pickup": 0.697,
+"free_intro": false,
+"intro": [
+{
+"start": 0.0,
+"end": 0.697,
+"chord": {
+"beat": 0,
+"beats": 3,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+48,
+60
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 0
+}
+}
+],
+"bars": [
+{
+"number": 1,
+"beat_times": [
+0.697,
+1.254,
+1.811
+],
+"end": 2.368,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+48,
+60
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 0
+}
+]
+},
+{
+"number": 2,
+"beat_times": [
+2.368,
+2.926,
+3.483
+],
+"end": 4.04,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+48,
+60
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 0
+},
+{
+"beat": 2,
+"beats": 1,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 1
+}
+]
+},
+{
+"number": 3,
+"beat_times": [
+4.04,
+4.598,
+5.155
+],
+"end": 5.712,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 1
+}
+]
+},
+{
+"number": 4,
+"beat_times": [
+5.712,
+6.269,
+6.827
+],
+"end": 7.384,
+"chords": [
+{
+"beat": 0,
+"beats": 1,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 1
+},
+{
+"beat": 1,
+"beats": 2,
+"root": 9,
+"quality": "m",
+"bass": 9,
+"lh": [
+45,
+57
+],
+"rh": [
+64,
+69,
+72
+],
+"seg_index": 2
+}
+]
+},
+{
+"number": 5,
+"beat_times": [
+7.384,
+7.941,
+8.499
+],
+"end": 9.056,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 9,
+"quality": "m",
+"bass": 9,
+"lh": [
+45,
+57
+],
+"rh": [
+64,
+69,
+72
+],
+"seg_index": 2
+}
+]
+},
+{
+"number": 6,
+"beat_times": [
+9.056,
+9.567,
+10.17
+],
+"end": 10.728,
+"chords": [
+{
+"beat": 0,
+"beats": 1,
+"root": 9,
+"quality": "m",
+"bass": 9,
+"lh": [
+45,
+57
+],
+"rh": [
+64,
+69,
+72
+],
+"seg_index": 2
+},
+{
+"beat": 1,
+"beats": 2,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 3
+}
+]
+},
+{
+"number": 7,
+"beat_times": [
+10.728,
+11.285,
+11.842
+],
+"end": 12.399,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 3
+}
+]
+},
+{
+"number": 8,
+"beat_times": [
+12.399,
+12.957,
+13.514
+],
+"end": 14.071,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 10,
+"quality": "maj7",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+62,
+65,
+69,
+70
+],
+"seg_index": 4
+}
+]
+},
+{
+"number": 9,
+"beat_times": [
+14.071,
+14.629,
+15.186
+],
+"end": 15.766,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 10,
+"quality": "maj7",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+62,
+65,
+69,
+70
+],
+"seg_index": 4
+},
+{
+"beat": 2,
+"beats": 1,
+"root": 3,
+"quality": "maj7",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+74,
+75
+],
+"seg_index": 5
+}
+]
+},
+{
+"number": 10,
+"beat_times": [
+15.766,
+16.324,
+16.881
+],
+"end": 17.438,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 3,
+"quality": "maj7",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+74,
+75
+],
+"seg_index": 5
+}
+]
+},
+{
+"number": 11,
+"beat_times": [
+17.438,
+17.995,
+18.506
+],
+"end": 19.11,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 3,
+"quality": "maj7",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+74,
+75
+],
+"seg_index": 5
+},
+{
+"beat": 2,
+"beats": 1,
+"root": 8,
+"quality": "maj7",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+67,
+68,
+72,
+75
+],
+"seg_index": 6
+}
+]
+},
+{
+"number": 12,
+"beat_times": [
+19.11,
+19.667,
+20.225
+],
+"end": 20.782,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 8,
+"quality": "maj7",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+67,
+68,
+72,
+75
+],
+"seg_index": 6
+}
+]
+},
+{
+"number": 13,
+"beat_times": [
+20.782,
+21.339,
+21.896
+],
+"end": 22.454,
+"chords": [
+{
+"beat": 0,
+"beats": 1,
+"root": 8,
+"quality": "maj7",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+67,
+68,
+72,
+75
+],
+"seg_index": 6
+},
+{
+"beat": 1,
+"beats": 2,
+"root": 1,
+"quality": "maj7",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+65,
+68,
+72,
+73
+],
+"seg_index": 7
+}
+]
+},
+{
+"number": 14,
+"beat_times": [
+22.454,
+23.011,
+23.568
+],
+"end": 24.126,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 1,
+"quality": "maj7",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+65,
+68,
+72,
+73
+],
+"seg_index": 7
+}
+]
+},
+{
+"number": 15,
+"beat_times": [
+24.126,
+24.683,
+25.24
+],
+"end": 25.797,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+50,
+62
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 8
+}
+]
+},
+{
+"number": 16,
+"beat_times": [
+25.797,
+26.355,
+26.912
+],
+"end": 27.423,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+52,
+64
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 9
+}
+]
+},
+{
+"number": 17,
+"beat_times": [
+27.423,
+28.026,
+28.584
+],
+"end": 29.141,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 10
+}
+]
+},
+{
+"number": 18,
+"beat_times": [
+29.141,
+29.698,
+30.256
+],
+"end": 30.836,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 10
+},
+{
+"beat": 2,
+"beats": 1,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+38,
+50
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 11
+}
+]
+},
+{
+"number": 19,
+"beat_times": [
+30.836,
+31.393,
+31.951
+],
+"end": 32.508,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+38,
+50
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 11
+},
+{
+"beat": 2,
+"beats": 1,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+40,
+52
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 12
+}
+]
+},
+{
+"number": 20,
+"beat_times": [
+32.508,
+33.065,
+33.622
+],
+"end": 34.18,
+"chords": [
+{
+"beat": 0,
+"beats": 1,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+40,
+52
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 12
+},
+{
+"beat": 1,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 13
+}
+]
+},
+{
+"number": 21,
+"beat_times": [
+34.18,
+34.737,
+35.294
+],
+"end": 35.852,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 13
+}
+]
+},
+{
+"number": 22,
+"beat_times": [
+35.852,
+36.409,
+36.966
+],
+"end": 37.523,
+"chords": [
+{
+"beat": 0,
+"beats": 1,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 13
+},
+{
+"beat": 1,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 14
+}
+]
+},
+{
+"number": 23,
+"beat_times": [
+37.523,
+38.081,
+38.638
+],
+"end": 39.195,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 14
+}
+]
+},
+{
+"number": 24,
+"beat_times": [
+39.195,
+39.753,
+40.31
+],
+"end": 40.867,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 15
+}
+]
+},
+{
+"number": 25,
+"beat_times": [
+40.867,
+41.424,
+41.982
+],
+"end": 42.539,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 15
+},
+{
+"beat": 2,
+"beats": 1,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 16
+}
+]
+},
+{
+"number": 26,
+"beat_times": [
+42.539,
+43.096,
+43.654
+],
+"end": 44.211,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 16
+}
+]
+},
+{
+"number": 27,
+"beat_times": [
+44.211,
+44.768,
+45.325
+],
+"end": 45.883,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 16
+},
+{
+"beat": 2,
+"beats": 1,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 17
+}
+]
+},
+{
+"number": 28,
+"beat_times": [
+45.883,
+46.44,
+46.997
+],
+"end": 47.554,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 17
+}
+]
+},
+{
+"number": 29,
+"beat_times": [
+47.554,
+48.112,
+48.669
+],
+"end": 49.226,
+"chords": [
+{
+"beat": 0,
+"beats": 1,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 17
+},
+{
+"beat": 1,
+"beats": 2,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 18
+}
+]
+},
+{
+"number": 30,
+"beat_times": [
+49.226,
+49.784,
+50.341
+],
+"end": 50.898,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 18
+}
+]
+},
+{
+"number": 31,
+"beat_times": [
+50.898,
+51.479,
+52.036
+],
+"end": 52.593,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 19
+}
+]
+},
+{
+"number": 32,
+"beat_times": [
+52.593,
+53.15,
+53.708
+],
+"end": 54.265,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 19
+}
+]
+},
+{
+"number": 33,
+"beat_times": [
+54.265,
+54.822,
+55.38
+],
+"end": 55.937,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 8,
+"quality": "",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+68,
+72,
+75
+],
+"seg_index": 20
+}
+]
+},
+{
+"number": 34,
+"beat_times": [
+55.937,
+56.494,
+57.028
+],
+"end": 57.609,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 8,
+"quality": "",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+68,
+72,
+75
+],
+"seg_index": 20
+},
+{
+"beat": 2,
+"beats": 1,
+"root": 1,
+"quality": "",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+68,
+73,
+77
+],
+"seg_index": 21
+}
+]
+},
+{
+"number": 35,
+"beat_times": [
+57.609,
+58.166,
+58.723
+],
+"end": 59.281,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 1,
+"quality": "",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+68,
+73,
+77
+],
+"seg_index": 21
+}
+]
+},
+{
+"number": 36,
+"beat_times": [
+59.281,
+59.838,
+60.395
+],
+"end": 60.952,
+"chords": [
+{
+"beat": 0,
+"beats": 1,
+"root": 1,
+"quality": "",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+68,
+73,
+77
+],
+"seg_index": 21
+},
+{
+"beat": 1,
+"beats": 2,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+50,
+62
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 22
+}
+]
+},
+{
+"number": 37,
+"beat_times": [
+60.952,
+61.463,
+62.067
+],
+"end": 62.624,
+"chords": [
+{
+"beat": 0,
+"beats": 1,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+50,
+62
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 22
+},
+{
+"beat": 1,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+52,
+64
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 23
+}
+]
+},
+{
+"number": 38,
+"beat_times": [
+62.624,
+63.181,
+63.739
+],
+"end": 64.296,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 24
+}
+]
+},
+{
+"number": 39,
+"beat_times": [
+64.296,
+64.853,
+65.411
+],
+"end": 65.921,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 24
+}
+]
+},
+{
+"number": 40,
+"beat_times": [
+65.921,
+66.525,
+67.082
+],
+"end": 67.663,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+38,
+50
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 25
+},
+{
+"beat": 2,
+"beats": 1,
+"root": 4,
+"quality": "m",
+"bass": 4,
+"lh": [
+40,
+52
+],
+"rh": [
+67,
+71,
+76
+],
+"seg_index": 26
+}
+]
+},
+{
+"number": 41,
+"beat_times": [
+67.663,
+68.197,
+68.754
+],
+"end": 69.335,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 4,
+"quality": "m",
+"bass": 4,
+"lh": [
+40,
+52
+],
+"rh": [
+67,
+71,
+76
+],
+"seg_index": 26
+},
+{
+"beat": 2,
+"beats": 1,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 27
+}
+]
+},
+{
+"number": 42,
+"beat_times": [
+69.335,
+69.892,
+70.449
+],
+"end": 71.007,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 27
+}
+]
+},
+{
+"number": 43,
+"beat_times": [
+71.007,
+71.564,
+72.121
+],
+"end": 72.678,
+"chords": [
+{
+"beat": 0,
+"beats": 1,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 27
+},
+{
+"beat": 1,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 28
+}
+]
+},
+{
+"number": 44,
+"beat_times": [
+72.678,
+73.236,
+73.793
+],
+"end": 74.35,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 28
+}
+]
+},
+{
+"number": 45,
+"beat_times": [
+74.35,
+74.884,
+75.465
+],
+"end": 76.022,
+"chords": [
+{
+"beat": 0,
+"beats": 1,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 28
+},
+{
+"beat": 1,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 29
+}
+]
+},
+{
+"number": 46,
+"beat_times": [
+76.022,
+76.579,
+77.137
+],
+"end": 77.694,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 29
+}
+]
+},
+{
+"number": 47,
+"beat_times": [
+77.694,
+78.251,
+78.809
+],
+"end": 79.366,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 30
+}
+]
+},
+{
+"number": 48,
+"beat_times": [
+79.366,
+79.923,
+80.48
+],
+"end": 81.038,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 30
+}
+]
+},
+{
+"number": 49,
+"beat_times": [
+81.038,
+81.595,
+82.152
+],
+"end": 82.709,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 31
+}
+]
+},
+{
+"number": 50,
+"beat_times": [
+82.709,
+83.267,
+83.801
+],
+"end": 84.381,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 31
+},
+{
+"beat": 2,
+"beats": 1,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 32
+}
+]
+},
+{
+"number": 51,
+"beat_times": [
+84.381,
+84.939,
+85.496
+],
+"end": 86.053,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 32
+}
+]
+},
+{
+"number": 52,
+"beat_times": [
+86.053,
+86.61,
+87.191
+],
+"end": 87.748,
+"chords": [
+{
+"beat": 0,
+"beats": 1,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 32
+},
+{
+"beat": 1,
+"beats": 2,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 33
+}
+]
+},
+{
+"number": 53,
+"beat_times": [
+87.748,
+88.305,
+88.863
+],
+"end": 89.42,
+"chords": [
+{
+"beat": 0,
+"beats": 3,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 33
+}
+]
+}
+]
+},
+"4_2.0": {
+"meter": 4,
+"bpm": 215.43985637342826,
+"pickup": 0.116,
+"free_intro": false,
+"intro": [],
+"bars": [
+{
+"number": 1,
+"beat_times": [
+0.116,
+0.4065,
+0.697,
+0.9755
+],
+"end": 1.254,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+48,
+60
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 0
+}
+]
+},
+{
+"number": 2,
+"beat_times": [
+1.254,
+1.5325,
+1.811,
+2.0895
+],
+"end": 2.368,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+48,
+60
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 0
+}
+]
+},
+{
+"number": 3,
+"beat_times": [
+2.368,
+2.6470000000000002,
+2.926,
+3.2045000000000003
+],
+"end": 3.483,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+48,
+60
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 0
+}
+]
+},
+{
+"number": 4,
+"beat_times": [
+3.483,
+3.7615,
+4.04,
+4.319
+],
+"end": 4.598,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 1
+}
+]
+},
+{
+"number": 5,
+"beat_times": [
+4.598,
+4.8765,
+5.155,
+5.4335
+],
+"end": 5.712,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 1
+}
+]
+},
+{
+"number": 6,
+"beat_times": [
+5.712,
+5.9905,
+6.269,
+6.548
+],
+"end": 6.827,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 1
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 9,
+"quality": "m",
+"bass": 9,
+"lh": [
+45,
+57
+],
+"rh": [
+64,
+69,
+72
+],
+"seg_index": 2
+}
+]
+},
+{
+"number": 7,
+"beat_times": [
+6.827,
+7.1055,
+7.384,
+7.6625
+],
+"end": 7.941,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 9,
+"quality": "m",
+"bass": 9,
+"lh": [
+45,
+57
+],
+"rh": [
+64,
+69,
+72
+],
+"seg_index": 2
+}
+]
+},
+{
+"number": 8,
+"beat_times": [
+7.941,
+8.22,
+8.499,
+8.7775
+],
+"end": 9.056,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 9,
+"quality": "m",
+"bass": 9,
+"lh": [
+45,
+57
+],
+"rh": [
+64,
+69,
+72
+],
+"seg_index": 2
+}
+]
+},
+{
+"number": 9,
+"beat_times": [
+9.056,
+9.311499999999999,
+9.567,
+9.868500000000001
+],
+"end": 10.17,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 9,
+"quality": "m",
+"bass": 9,
+"lh": [
+45,
+57
+],
+"rh": [
+64,
+69,
+72
+],
+"seg_index": 2
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 3
+}
+]
+},
+{
+"number": 10,
+"beat_times": [
+10.17,
+10.449,
+10.728,
+11.006499999999999
+],
+"end": 11.285,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 3
+}
+]
+},
+{
+"number": 11,
+"beat_times": [
+11.285,
+11.563500000000001,
+11.842,
+12.1205
+],
+"end": 12.399,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 3
+}
+]
+},
+{
+"number": 12,
+"beat_times": [
+12.399,
+12.678,
+12.957,
+13.2355
+],
+"end": 13.514,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 10,
+"quality": "maj7",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+62,
+65,
+69,
+70
+],
+"seg_index": 4
+}
+]
+},
+{
+"number": 13,
+"beat_times": [
+13.514,
+13.7925,
+14.071,
+14.35
+],
+"end": 14.629,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 10,
+"quality": "maj7",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+62,
+65,
+69,
+70
+],
+"seg_index": 4
+}
+]
+},
+{
+"number": 14,
+"beat_times": [
+14.629,
+14.907499999999999,
+15.186,
+15.475999999999999
+],
+"end": 15.766,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 10,
+"quality": "maj7",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+62,
+65,
+69,
+70
+],
+"seg_index": 4
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 3,
+"quality": "maj7",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+74,
+75
+],
+"seg_index": 5
+}
+]
+},
+{
+"number": 15,
+"beat_times": [
+15.766,
+16.045,
+16.324,
+16.6025
+],
+"end": 16.881,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 3,
+"quality": "maj7",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+74,
+75
+],
+"seg_index": 5
+}
+]
+},
+{
+"number": 16,
+"beat_times": [
+16.881,
+17.1595,
+17.438,
+17.7165
+],
+"end": 17.995,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 3,
+"quality": "maj7",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+74,
+75
+],
+"seg_index": 5
+}
+]
+},
+{
+"number": 17,
+"beat_times": [
+17.995,
+18.250500000000002,
+18.506,
+18.808
+],
+"end": 19.11,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 3,
+"quality": "maj7",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+74,
+75
+],
+"seg_index": 5
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 8,
+"quality": "maj7",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+67,
+68,
+72,
+75
+],
+"seg_index": 6
+}
+]
+},
+{
+"number": 18,
+"beat_times": [
+19.11,
+19.3885,
+19.667,
+19.946
+],
+"end": 20.225,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 8,
+"quality": "maj7",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+67,
+68,
+72,
+75
+],
+"seg_index": 6
+}
+]
+},
+{
+"number": 19,
+"beat_times": [
+20.225,
+20.503500000000003,
+20.782,
+21.060499999999998
+],
+"end": 21.339,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 8,
+"quality": "maj7",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+67,
+68,
+72,
+75
+],
+"seg_index": 6
+}
+]
+},
+{
+"number": 20,
+"beat_times": [
+21.339,
+21.6175,
+21.896,
+22.175
+],
+"end": 22.454,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 1,
+"quality": "maj7",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+65,
+68,
+72,
+73
+],
+"seg_index": 7
+}
+]
+},
+{
+"number": 21,
+"beat_times": [
+22.454,
+22.7325,
+23.011,
+23.2895
+],
+"end": 23.568,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 1,
+"quality": "maj7",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+65,
+68,
+72,
+73
+],
+"seg_index": 7
+}
+]
+},
+{
+"number": 22,
+"beat_times": [
+23.568,
+23.847,
+24.126,
+24.4045
+],
+"end": 24.683,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 1,
+"quality": "maj7",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+65,
+68,
+72,
+73
+],
+"seg_index": 7
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+50,
+62
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 8
+}
+]
+},
+{
+"number": 23,
+"beat_times": [
+24.683,
+24.9615,
+25.24,
+25.5185
+],
+"end": 25.797,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+50,
+62
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 8
+}
+]
+},
+{
+"number": 24,
+"beat_times": [
+25.797,
+26.076,
+26.355,
+26.633499999999998
+],
+"end": 26.912,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+52,
+64
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 9
+}
+]
+},
+{
+"number": 25,
+"beat_times": [
+26.912,
+27.167499999999997,
+27.423,
+27.7245
+],
+"end": 28.026,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+52,
+64
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 9
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 10
+}
+]
+},
+{
+"number": 26,
+"beat_times": [
+28.026,
+28.305,
+28.584,
+28.862499999999997
+],
+"end": 29.141,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 10
+}
+]
+},
+{
+"number": 27,
+"beat_times": [
+29.141,
+29.4195,
+29.698,
+29.977
+],
+"end": 30.256,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 10
+}
+]
+},
+{
+"number": 28,
+"beat_times": [
+30.256,
+30.546,
+30.836,
+31.1145
+],
+"end": 31.393,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+38,
+50
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 11
+}
+]
+},
+{
+"number": 29,
+"beat_times": [
+31.393,
+31.672,
+31.951,
+32.2295
+],
+"end": 32.508,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+38,
+50
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 11
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+40,
+52
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 12
+}
+]
+},
+{
+"number": 30,
+"beat_times": [
+32.508,
+32.786500000000004,
+33.065,
+33.3435
+],
+"end": 33.622,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+40,
+52
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 12
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 13
+}
+]
+},
+{
+"number": 31,
+"beat_times": [
+33.622,
+33.900999999999996,
+34.18,
+34.4585
+],
+"end": 34.737,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 13
+}
+]
+},
+{
+"number": 32,
+"beat_times": [
+34.737,
+35.0155,
+35.294,
+35.57299999999999
+],
+"end": 35.852,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 13
+}
+]
+},
+{
+"number": 33,
+"beat_times": [
+35.852,
+36.1305,
+36.409,
+36.6875
+],
+"end": 36.966,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 13
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 14
+}
+]
+},
+{
+"number": 34,
+"beat_times": [
+36.966,
+37.2445,
+37.523,
+37.80200000000001
+],
+"end": 38.081,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 14
+}
+]
+},
+{
+"number": 35,
+"beat_times": [
+38.081,
+38.3595,
+38.638,
+38.9165
+],
+"end": 39.195,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 14
+}
+]
+},
+{
+"number": 36,
+"beat_times": [
+39.195,
+39.474000000000004,
+39.753,
+40.0315
+],
+"end": 40.31,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 15
+}
+]
+},
+{
+"number": 37,
+"beat_times": [
+40.31,
+40.588499999999996,
+40.867,
+41.1455
+],
+"end": 41.424,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 15
+}
+]
+},
+{
+"number": 38,
+"beat_times": [
+41.424,
+41.703,
+41.982,
+42.2605
+],
+"end": 42.539,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 15
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 16
+}
+]
+},
+{
+"number": 39,
+"beat_times": [
+42.539,
+42.817499999999995,
+43.096,
+43.375
+],
+"end": 43.654,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 16
+}
+]
+},
+{
+"number": 40,
+"beat_times": [
+43.654,
+43.932500000000005,
+44.211,
+44.4895
+],
+"end": 44.768,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 16
+}
+]
+},
+{
+"number": 41,
+"beat_times": [
+44.768,
+45.0465,
+45.325,
+45.604
+],
+"end": 45.883,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 16
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 17
+}
+]
+},
+{
+"number": 42,
+"beat_times": [
+45.883,
+46.161500000000004,
+46.44,
+46.7185
+],
+"end": 46.997,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 17
+}
+]
+},
+{
+"number": 43,
+"beat_times": [
+46.997,
+47.2755,
+47.554,
+47.833
+],
+"end": 48.112,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 17
+}
+]
+},
+{
+"number": 44,
+"beat_times": [
+48.112,
+48.3905,
+48.669,
+48.9475
+],
+"end": 49.226,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 18
+}
+]
+},
+{
+"number": 45,
+"beat_times": [
+49.226,
+49.504999999999995,
+49.784,
+50.0625
+],
+"end": 50.341,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 18
+}
+]
+},
+{
+"number": 46,
+"beat_times": [
+50.341,
+50.6195,
+50.898,
+51.188500000000005
+],
+"end": 51.479,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 18
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 19
+}
+]
+},
+{
+"number": 47,
+"beat_times": [
+51.479,
+51.7575,
+52.036,
+52.3145
+],
+"end": 52.593,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 19
+}
+]
+},
+{
+"number": 48,
+"beat_times": [
+52.593,
+52.8715,
+53.15,
+53.429
+],
+"end": 53.708,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 19
+}
+]
+},
+{
+"number": 49,
+"beat_times": [
+53.708,
+53.9865,
+54.265,
+54.5435
+],
+"end": 54.822,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 19
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 8,
+"quality": "",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+68,
+72,
+75
+],
+"seg_index": 20
+}
+]
+},
+{
+"number": 50,
+"beat_times": [
+54.822,
+55.101,
+55.38,
+55.658500000000004
+],
+"end": 55.937,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 8,
+"quality": "",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+68,
+72,
+75
+],
+"seg_index": 20
+}
+]
+},
+{
+"number": 51,
+"beat_times": [
+55.937,
+56.2155,
+56.494,
+56.760999999999996
+],
+"end": 57.028,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 8,
+"quality": "",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+68,
+72,
+75
+],
+"seg_index": 20
+}
+]
+},
+{
+"number": 52,
+"beat_times": [
+57.028,
+57.3185,
+57.609,
+57.8875
+],
+"end": 58.166,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 1,
+"quality": "",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+68,
+73,
+77
+],
+"seg_index": 21
+}
+]
+},
+{
+"number": 53,
+"beat_times": [
+58.166,
+58.4445,
+58.723,
+59.001999999999995
+],
+"end": 59.281,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 1,
+"quality": "",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+68,
+73,
+77
+],
+"seg_index": 21
+}
+]
+},
+{
+"number": 54,
+"beat_times": [
+59.281,
+59.5595,
+59.838,
+60.1165
+],
+"end": 60.395,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 1,
+"quality": "",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+68,
+73,
+77
+],
+"seg_index": 21
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+50,
+62
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 22
+}
+]
+},
+{
+"number": 55,
+"beat_times": [
+60.395,
+60.673500000000004,
+60.952,
+61.207499999999996
+],
+"end": 61.463,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+50,
+62
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 22
+}
+]
+},
+{
+"number": 56,
+"beat_times": [
+61.463,
+61.765,
+62.067,
+62.3455
+],
+"end": 62.624,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+52,
+64
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 23
+}
+]
+},
+{
+"number": 57,
+"beat_times": [
+62.624,
+62.9025,
+63.181,
+63.459999999999994
+],
+"end": 63.739,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 24
+}
+]
+},
+{
+"number": 58,
+"beat_times": [
+63.739,
+64.0175,
+64.296,
+64.5745
+],
+"end": 64.853,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 24
+}
+]
+},
+{
+"number": 59,
+"beat_times": [
+64.853,
+65.132,
+65.411,
+65.666
+],
+"end": 65.921,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 24
+}
+]
+},
+{
+"number": 60,
+"beat_times": [
+65.921,
+66.22300000000001,
+66.525,
+66.8035
+],
+"end": 67.082,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+38,
+50
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 25
+}
+]
+},
+{
+"number": 61,
+"beat_times": [
+67.082,
+67.3725,
+67.663,
+67.93
+],
+"end": 68.197,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 4,
+"quality": "m",
+"bass": 4,
+"lh": [
+40,
+52
+],
+"rh": [
+67,
+71,
+76
+],
+"seg_index": 26
+}
+]
+},
+{
+"number": 62,
+"beat_times": [
+68.197,
+68.47550000000001,
+68.754,
+69.0445
+],
+"end": 69.335,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 4,
+"quality": "m",
+"bass": 4,
+"lh": [
+40,
+52
+],
+"rh": [
+67,
+71,
+76
+],
+"seg_index": 26
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 27
+}
+]
+},
+{
+"number": 63,
+"beat_times": [
+69.335,
+69.61349999999999,
+69.892,
+70.1705
+],
+"end": 70.449,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 27
+}
+]
+},
+{
+"number": 64,
+"beat_times": [
+70.449,
+70.72800000000001,
+71.007,
+71.2855
+],
+"end": 71.564,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 27
+}
+]
+},
+{
+"number": 65,
+"beat_times": [
+71.564,
+71.8425,
+72.121,
+72.39949999999999
+],
+"end": 72.678,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 28
+}
+]
+},
+{
+"number": 66,
+"beat_times": [
+72.678,
+72.957,
+73.236,
+73.5145
+],
+"end": 73.793,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 28
+}
+]
+},
+{
+"number": 67,
+"beat_times": [
+73.793,
+74.0715,
+74.35,
+74.61699999999999
+],
+"end": 74.884,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 28
+}
+]
+},
+{
+"number": 68,
+"beat_times": [
+74.884,
+75.1745,
+75.465,
+75.74350000000001
+],
+"end": 76.022,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 29
+}
+]
+},
+{
+"number": 69,
+"beat_times": [
+76.022,
+76.3005,
+76.579,
+76.858
+],
+"end": 77.137,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 29
+}
+]
+},
+{
+"number": 70,
+"beat_times": [
+77.137,
+77.41550000000001,
+77.694,
+77.9725
+],
+"end": 78.251,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 29
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 30
+}
+]
+},
+{
+"number": 71,
+"beat_times": [
+78.251,
+78.53,
+78.809,
+79.0875
+],
+"end": 79.366,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 30
+}
+]
+},
+{
+"number": 72,
+"beat_times": [
+79.366,
+79.6445,
+79.923,
+80.20150000000001
+],
+"end": 80.48,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 30
+}
+]
+},
+{
+"number": 73,
+"beat_times": [
+80.48,
+80.759,
+81.038,
+81.31649999999999
+],
+"end": 81.595,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 30
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 31
+}
+]
+},
+{
+"number": 74,
+"beat_times": [
+81.595,
+81.8735,
+82.152,
+82.4305
+],
+"end": 82.709,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 31
+}
+]
+},
+{
+"number": 75,
+"beat_times": [
+82.709,
+82.988,
+83.267,
+83.53399999999999
+],
+"end": 83.801,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 31
+}
+]
+},
+{
+"number": 76,
+"beat_times": [
+83.801,
+84.09100000000001,
+84.381,
+84.66
+],
+"end": 84.939,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 32
+}
+]
+},
+{
+"number": 77,
+"beat_times": [
+84.939,
+85.2175,
+85.496,
+85.77449999999999
+],
+"end": 86.053,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 32
+}
+]
+},
+{
+"number": 78,
+"beat_times": [
+86.053,
+86.3315,
+86.61,
+86.9005
+],
+"end": 87.191,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 32
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 33
+}
+]
+},
+{
+"number": 79,
+"beat_times": [
+87.191,
+87.46950000000001,
+87.748,
+88.0265
+],
+"end": 88.305,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 33
+}
+]
+},
+{
+"number": 80,
+"beat_times": [
+88.305,
+88.584,
+88.863,
+89.14150000000001
+],
+"end": 89.42,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 33
+}
+]
+}
+]
+},
+"None_0.5": {
+"meter": 4,
+"bpm": 53.81165919282536,
+"pickup": 0.116,
+"free_intro": false,
+"intro": [],
+"bars": [
+{
+"number": 1,
+"beat_times": [
+0.116,
+1.254,
+2.368,
+3.483
+],
+"end": 4.598,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+48,
+60
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 0
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 1
+}
+]
+},
+{
+"number": 2,
+"beat_times": [
+4.598,
+5.712,
+6.827,
+7.941
+],
+"end": 9.056,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 1
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 9,
+"quality": "m",
+"bass": 9,
+"lh": [
+45,
+57
+],
+"rh": [
+64,
+69,
+72
+],
+"seg_index": 2
+}
+]
+},
+{
+"number": 3,
+"beat_times": [
+9.056,
+10.17,
+11.285,
+12.399
+],
+"end": 13.514,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "maj7",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+64,
+65,
+69,
+72
+],
+"seg_index": 3
+}
+]
+},
+{
+"number": 4,
+"beat_times": [
+13.514,
+14.629,
+15.766,
+16.881
+],
+"end": 17.995,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 10,
+"quality": "maj7",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+62,
+65,
+69,
+70
+],
+"seg_index": 4
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 3,
+"quality": "maj7",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+74,
+75
+],
+"seg_index": 5
+}
+]
+},
+{
+"number": 5,
+"beat_times": [
+17.995,
+19.11,
+20.225,
+21.339
+],
+"end": 22.454,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 8,
+"quality": "maj7",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+67,
+68,
+72,
+75
+],
+"seg_index": 6
+}
+]
+},
+{
+"number": 6,
+"beat_times": [
+22.454,
+23.568,
+24.683,
+25.797
+],
+"end": 26.912,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 1,
+"quality": "maj7",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+65,
+68,
+72,
+73
+],
+"seg_index": 7
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+50,
+62
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 8
+}
+]
+},
+{
+"number": 7,
+"beat_times": [
+26.912,
+28.026,
+29.141,
+30.256
+],
+"end": 31.393,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 10
+}
+]
+},
+{
+"number": 8,
+"beat_times": [
+31.393,
+32.508,
+33.622,
+34.737
+],
+"end": 35.852,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+40,
+52
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 12
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 13
+}
+]
+},
+{
+"number": 9,
+"beat_times": [
+35.852,
+36.966,
+38.081,
+39.195
+],
+"end": 40.31,
+"chords": [
+{
+"beat": 0,
+"beats": 4,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 14
+}
+]
+},
+{
+"number": 10,
+"beat_times": [
+40.31,
+41.424,
+42.539,
+43.654
+],
+"end": 44.768,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 15
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 16
+}
+]
+},
+{
+"number": 11,
+"beat_times": [
+44.768,
+45.883,
+46.997,
+48.112
+],
+"end": 49.226,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 17
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 18
+}
+]
+},
+{
+"number": 12,
+"beat_times": [
+49.226,
+50.341,
+51.479,
+52.593
+],
+"end": 53.708,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 18
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 19
+}
+]
+},
+{
+"number": 13,
+"beat_times": [
+53.708,
+54.822,
+55.937,
+57.028
+],
+"end": 58.166,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 8,
+"quality": "",
+"bass": 8,
+"lh": [
+44,
+56
+],
+"rh": [
+68,
+72,
+75
+],
+"seg_index": 20
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 1,
+"quality": "",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+68,
+73,
+77
+],
+"seg_index": 21
+}
+]
+},
+{
+"number": 14,
+"beat_times": [
+58.166,
+59.281,
+60.395,
+61.463
+],
+"end": 62.624,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 1,
+"quality": "",
+"bass": 1,
+"lh": [
+49,
+61
+],
+"rh": [
+68,
+73,
+77
+],
+"seg_index": 21
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 4,
+"lh": [
+52,
+64
+],
+"rh": [
+67,
+72,
+76
+],
+"seg_index": 23
+}
+]
+},
+{
+"number": 15,
+"beat_times": [
+62.624,
+63.739,
+64.853,
+65.921
+],
+"end": 67.082,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+69,
+72,
+77
+],
+"seg_index": 24
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 2,
+"quality": "m",
+"bass": 2,
+"lh": [
+38,
+50
+],
+"rh": [
+69,
+74,
+77
+],
+"seg_index": 25
+}
+]
+},
+{
+"number": 16,
+"beat_times": [
+67.082,
+68.197,
+69.335,
+70.449
+],
+"end": 71.564,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 4,
+"quality": "m",
+"bass": 4,
+"lh": [
+40,
+52
+],
+"rh": [
+67,
+71,
+76
+],
+"seg_index": 26
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 27
+}
+]
+},
+{
+"number": 17,
+"beat_times": [
+71.564,
+72.678,
+73.793,
+74.884
+],
+"end": 76.022,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 28
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 29
+}
+]
+},
+{
+"number": 18,
+"beat_times": [
+76.022,
+77.137,
+78.251,
+79.366
+],
+"end": 80.48,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 29
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 0,
+"quality": "",
+"bass": 0,
+"lh": [
+36,
+48
+],
+"rh": [
+64,
+67,
+72
+],
+"seg_index": 30
+}
+]
+},
+{
+"number": 19,
+"beat_times": [
+80.48,
+81.595,
+82.709,
+83.801
+],
+"end": 84.939,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 5,
+"quality": "",
+"bass": 5,
+"lh": [
+41,
+53
+],
+"rh": [
+65,
+69,
+72
+],
+"seg_index": 31
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 32
+}
+]
+},
+{
+"number": 20,
+"beat_times": [
+84.939,
+86.053,
+87.191,
+88.305
+],
+"end": 89.42,
+"chords": [
+{
+"beat": 0,
+"beats": 2,
+"root": 10,
+"quality": "",
+"bass": 10,
+"lh": [
+46,
+58
+],
+"rh": [
+65,
+70,
+74
+],
+"seg_index": 32
+},
+{
+"beat": 2,
+"beats": 2,
+"root": 3,
+"quality": "",
+"bass": 3,
+"lh": [
+51,
+63
+],
+"rh": [
+67,
+70,
+75
+],
+"seg_index": 33
+}
+]
+}
+]
+}
+}

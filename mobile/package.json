@@ -1,0 +1,29 @@
+{
+  "name": "akkorderkennung-mobile",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Akkorderkennung als Android-App (Capacitor)",
+  "type": "module",
+  "scripts": {
+    "libs": "node tools/copy-libs.mjs",
+    "serve": "node tools/copy-libs.mjs && cd www && python3 -m http.server 8765",
+    "sync": "node tools/copy-libs.mjs && npx cap sync android",
+    "apk": "node tools/copy-libs.mjs && npx cap sync android && cd android && ./gradlew assembleDebug",
+    "test": "node test/compare_sheet.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/share": "^9.0.2",
+    "onnxruntime-web": "^1.31.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "onnxruntime-node": "^1.31.1"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
